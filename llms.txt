@@ -1,0 +1,71 @@
+# Okemamy
+
+> Okemamy est un groupe basé à Dakar (Sénégal) avec deux pôles : **Digital & Technologie** (agence de développement web et mobile, design, social media et formation numérique) et **Agriculture** (culture, transformation et valorisation du bissap). Plus de 50 projets livrés, plus de 30 clients et partenaires, plus de 1 350 apprenants formés.
+
+Okemamy conçoit des applications web et mobiles pour les startups, entreprises et institutions africaines (santé, mobilité, e-commerce, éducation, secteur public). L'équipe intervient au Sénégal, en Côte d'Ivoire, au Togo et dans toute l'Afrique francophone, en présentiel ou à distance, en français et en anglais.
+
+## Contact
+
+- WhatsApp (devis et nouveaux projets) : +221 78 826 76 76 — https://wa.me/221788267676
+- Téléphone : +221 77 685 72 98
+- E-mail : contact@okemamy.com
+- Adresse : Sicap Foire N°111, Dakar, Sénégal
+- Horaires : du lundi au vendredi, 9h00–18h00 (heure de Dakar, GMT)
+- LinkedIn : https://www.linkedin.com/company/okemamy/
+
+## Pages
+
+- [Accueil](https://okemamy.com/) : présentation du groupe, services, pôle Agriculture, méthode, FAQ et contact
+- [Réalisations](https://okemamy.com/realisations.html) : portfolio des projets web, mobile et formation
+- Version anglaise : https://okemamy.com/?lang=en
+
+## Services — pôle Digital & Technologie
+
+- **Développement web** : plateformes, marketplaces et back-offices sur mesure (Ruby on Rails, NestJS, Next.js, Vue.js).
+- **Applications mobiles** : apps Android et iOS performantes, y compris hors ligne et sur réseaux instables (Flutter).
+- **Design produit & graphique** : UI/UX, Figma, identité visuelle.
+- **Médias sociaux** : stratégie, contenus, community management.
+- **Formation numérique** : bootcamps et programmes de formation au développement, avec Simplon, l'OIF (D-CLIC) et Energy Generation.
+- **Accompagnement technique** : architecture, choix technologiques, revue de code et stratégie produit pour les startups.
+
+## Pôle Agriculture
+
+Okemamy cultive, transforme et valorise le **bissap** (hibiscus) au Sénégal : culture, récolte, séchage, tri et conditionnement, au sein d'une filière courte, responsable et traçable (bassin arachidier et Nord-Ouest du Sénégal).
+
+## Réalisations
+
+- **Institut Pasteur de Dakar** (Santé publique) — Applications web et mobiles pour la surveillance épidémiologique, les laboratoires et le transport d'échantillons, avec intégration des normes HPRIM. Technologies : Flutter, NestJS, Santé. Statut : en cours.
+- **Tukki Jamm** (Mobilité · Covoiturage) — Solution de covoiturage domicile-travail pour entreprises en Afrique de l'Ouest — web, Android et iOS. Pilotage technique d'une équipe de 8 personnes. Technologies : Flutter, Rails, Next.js. Statut : livré.
+- **Yoonema** (Marketplace · Made in Senegal) — Marketplace e-commerce dédiée aux producteurs et artisans sénégalais. Boutique vendeur, catalogue multi-catégories et parcours acheteur mobile-first. Technologies : Rails, Marketplace, E-commerce. Statut : livré. Lien : https://yoonema.com/
+- **Shopmeaway** (E-commerce) — Plateforme e-commerce desservant plus de 25 000 clients en Afrique. Conception, développement et amélioration continue en équipe. Technologies : Rails, Vue.js, E-commerce. Statut : livré.
+- **SN Software** (Secteurs public & agricole) — Applications mobiles critiques multi-secteurs (défense, agriculture). Analyse des besoins métiers et architecture performante. Technologies : Flutter, PostgreSQL, Keycloak. Statut : livré.
+- **Jenparle — Respublica Conseil** (Concertation citoyenne) — Développement et évolution de la plateforme de concertation et dialogue collaboratif. Authentification par filtrage IP et refonte UX. Technologies : Rails, React, GraphQL. Statut : livré.
+- **Plateforme électorale 2024** (Golob Soft) — Frontend de gestion des partis politiques et remontée d'informations lors des élections présidentielles 2024 au Sénégal. Technologies : Vue.js, Quasar, Leaflet. Statut : livré.
+- **Weebi** (Retail & caisse) — Application de caisse pour ventes, stock et comptes clients. Refonte du site (WordPress → Hugo) pour des performances accrues. Technologies : Go, Hugo, Mobile. Statut : livré.
+- **Plateforme RH — S2C Group** (Ressources humaines) — Gestion des CV, candidatures et processus internes. Scraping web et OCR pour l'extraction automatisée de données. Technologies : Rails, Vue.js, OCR. Statut : livré.
+- **ATNOS** (Services IT) — Développement, maintenance et évolution des plateformes Profilplus et Orly Paris pour un acteur IT français. Technologies : Rails, Vue.js, PostgreSQL. Statut : livré.
+- **Club Kossam / Club Thiossane** (E-commerce alimentaire) — Plateforme e-commerce de livraison de fruits et légumes frais à domicile — développement et amélioration continue. Technologies : Node.js, Vue.js, Leaflet. Statut : livré.
+- **Simplon Sénégal** (Formation & mentorat) — Xam Ak Jang Tech (300+ élèves, 50 professeurs), Teggu Ci Tech (200+ étudiants), Référentes Digitales 3FPT (25 femmes). Mentorat sur projets web et mobile. Technologies : Laravel, Flutter, Agile. Statut : livré.
+- **Energy Generation × D-CLIC** (Formation DWWM) — Formateur principal : parcours développement web et mobile pour 80 jeunes au Togo (HTML, CSS, JavaScript, Flutter, Agile/Scrum). Technologies : Flutter, JavaScript, Agile. Statut : livré.
+- **OIF — Programme D-CLIC** (Mentor expert) — Mentorat technique et pédagogique à distance pour apprenants francophones (HTML5, CSS3, PHP) dans le cadre des REL. Technologies : Mentorat, OIF, REL. Statut : en cours.
+- **Startups accompagnées** (Mentorat technique) — Conseil en architecture, choix technologiques, code review et stratégie produit pour yoonema, mafalia et kiliya. Technologies : Mentorat, Architecture, Produit. Statut : en cours.
+
+## Questions fréquentes
+
+### Quels types de projets accompagnez-vous ?
+Applications web et mobiles, marketplaces, plateformes institutionnelles et outils métiers — dans la santé, la mobilité, l'e-commerce ou l'éducation. Nous intervenons sur un nouveau produit comme sur un produit existant.
+
+### Travaillez-vous avec des clients hors du Sénégal ?
+Oui. Basés à Dakar, nous intervenons aussi au Togo, en Côte d'Ivoire et auprès de partenaires dans toute l'Afrique francophone, en présentiel ou à distance.
+
+### Quelles technologies utilisez-vous ?
+Principalement Flutter pour le mobile, Ruby on Rails, NestJS et Node.js côté serveur, Next.js et Vue.js côté web. Nous choisissons la stack en fonction de votre contexte, pas l'inverse.
+
+### Proposez-vous des formations ?
+Oui. Avec des partenaires comme Simplon, l'OIF (D-CLIC) ou Energy Generation, nous avons formé plus de 1 350 apprenants. Nous pouvons aussi former vos équipes internes.
+
+### Que fait le pôle Agriculture ?
+Il cultive, transforme et valorise le bissap (hibiscus), en structurant des filières courtes, responsables et traçables au Sénégal.
+
+### Comment démarrer un projet avec vous ?
+Écrivez-nous sur WhatsApp au +221 78 826 76 76, à contact@okemamy.com, ou appelez le +221 77 685 72 98. Nous organisons un premier échange pour comprendre vos besoins et vous proposer une approche adaptée.
