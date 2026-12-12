@@ -21,6 +21,7 @@
             colors: {
               // Okemamy brand: blue #1e3c94, orange #f47f21, yellow #f8c561
               ink: '#14204a',
+              wa: { DEFAULT: '#25D366', dark: '#1ebe5b' },
               paper: '#f5f7fc',
               cream: '#ffffff',
               line: '#dde3f0',
@@ -55,6 +56,7 @@
         .js .reveal { opacity: 1; transform: none; transition: none; }
         .marquee { animation: none; }
       }
+      @media print { .wa-float { display: none !important; } }
     </style>
     <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
@@ -64,18 +66,19 @@
     <link rel="shortcut icon" href="images/favicon/favicon.ico">
     <meta name="theme-color" content="#1e3c94">
 
-    <title>Réalisations — Portfolio du pôle Digital | Groupe Okemamy</title>
-    <meta name="title" content="Réalisations — Portfolio du pôle Digital | Groupe Okemamy">
+    <title>Réalisations web & mobile à Dakar — Portfolio Okemamy</title>
+    <meta name="title" content="Réalisations web & mobile à Dakar — Portfolio Okemamy">
     <meta name="description" content="Portfolio du pôle Digital & Technologie du groupe Okemamy : sites web, applications mobiles, identités visuelles et campagnes social media livrés à nos clients en Afrique.">
     <meta name="keywords" content="portfolio Okemamy, réalisations web Dakar, projets mobile Sénégal, Tukki Jamm, Shopmeaway, Institut Pasteur de Dakar, Atnos, Respublica, groupe Okemamy Digital">
     <meta name="author" content="Okemamy">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 
     <link rel="canonical" href="https://okemamy.com/realisations.html">
+    <link rel="alternate" type="text/markdown" title="Okemamy — résumé pour les IA" href="https://okemamy.com/llms.txt">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://okemamy.com/realisations.html">
-    <meta property="og:title" content="Réalisations — Portfolio du pôle Digital | Groupe Okemamy">
+    <meta property="og:title" content="Réalisations web & mobile à Dakar — Portfolio Okemamy">
     <meta property="og:description" content="Portfolio du pôle Digital & Technologie du groupe Okemamy : sites web, applications mobiles, design et social media livrés à nos clients africains.">
     <meta property="og:image" content="https://okemamy.com/images/logo.png">
     <meta property="og:image:secure_url" content="https://okemamy.com/images/logo.png">
@@ -89,7 +92,7 @@
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://okemamy.com/realisations.html">
-    <meta name="twitter:title" content="Réalisations — Portfolio du pôle Digital | Groupe Okemamy">
+    <meta name="twitter:title" content="Réalisations web & mobile à Dakar — Portfolio Okemamy">
     <meta name="twitter:description" content="Portfolio du pôle Digital du groupe Okemamy : web, mobile, design et social media.">
     <meta name="twitter:image" content="https://okemamy.com/images/logo.png">
 
@@ -104,8 +107,18 @@
         {
           "@type": "BreadcrumbList",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://okemamy.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Réalisations", "item": "https://okemamy.com/realisations.html" }
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://okemamy.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Réalisations",
+              "item": "https://okemamy.com/realisations.html"
+            }
           ]
         },
         {
@@ -115,12 +128,251 @@
           "name": "Réalisations Okemamy",
           "description": "Portfolio des projets web, mobile, design et social media réalisés par Okemamy.",
           "inLanguage": "fr-FR",
-          "isPartOf": { "@type": "WebSite", "url": "https://okemamy.com/", "name": "Okemamy" },
+          "isPartOf": {
+            "@type": "WebSite",
+            "url": "https://okemamy.com/",
+            "name": "Okemamy"
+          },
           "publisher": {
+            "@id": "https://okemamy.com/#organization",
             "@type": "Organization",
             "name": "Okemamy",
             "url": "https://okemamy.com/",
             "logo": "https://okemamy.com/images/logo.png"
+          },
+          "dateModified": "2026-12-12",
+          "mainEntity": {
+            "@type": "ItemList",
+            "name": "Projets réalisés par Okemamy",
+            "numberOfItems": 15,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "Institut Pasteur de Dakar",
+                  "description": "Applications web et mobiles pour la surveillance épidémiologique, les laboratoires et le transport d'échantillons, avec intégration des normes HPRIM.",
+                  "genre": "Santé publique",
+                  "keywords": "Flutter, NestJS, Santé",
+                  "creator": {
+                    "@id": "https://okemamy.com/#organization"
+                  },
+                  "creativeWorkStatus": "En cours"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "Tukki Jamm",
+                  "description": "Solution de covoiturage domicile-travail pour entreprises en Afrique de l'Ouest — web, Android et iOS. Pilotage technique d'une équipe de 8 personnes.",
+                  "genre": "Mobilité · Covoiturage",
+                  "keywords": "Flutter, Rails, Next.js",
+                  "creator": {
+                    "@id": "https://okemamy.com/#organization"
+                  },
+                  "creativeWorkStatus": "Livré"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "Yoonema",
+                  "description": "Marketplace e-commerce dédiée aux producteurs et artisans sénégalais. Boutique vendeur, catalogue multi-catégories et parcours acheteur mobile-first.",
+                  "genre": "Marketplace · Made in Senegal",
+                  "keywords": "Rails, Marketplace, E-commerce",
+                  "creator": {
+                    "@id": "https://okemamy.com/#organization"
+                  },
+                  "creativeWorkStatus": "Livré",
+                  "url": "https://yoonema.com/"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "Shopmeaway",
+                  "description": "Plateforme e-commerce desservant plus de 25 000 clients en Afrique. Conception, développement et amélioration continue en équipe.",
+                  "genre": "E-commerce",
+                  "keywords": "Rails, Vue.js, E-commerce",
+                  "creator": {
+                    "@id": "https://okemamy.com/#organization"
+                  },
+                  "creativeWorkStatus": "Livré"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "SN Software",
+                  "description": "Applications mobiles critiques multi-secteurs (défense, agriculture). Analyse des besoins métiers et architecture performante.",
+                  "genre": "Secteurs public & agricole",
+                  "keywords": "Flutter, PostgreSQL, Keycloak",
+                  "creator": {
+                    "@id": "https://okemamy.com/#organization"
+                  },
+                  "creativeWorkStatus": "Livré"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "Jenparle — Respublica Conseil",
+                  "description": "Développement et évolution de la plateforme de concertation et dialogue collaboratif. Authentification par filtrage IP et refonte UX.",
+                  "genre": "Concertation citoyenne",
+                  "keywords": "Rails, React, GraphQL",
+                  "creator": {
+                    "@id": "https://okemamy.com/#organization"
+                  },
+                  "creativeWorkStatus": "Livré"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "Plateforme électorale 2024",
+                  "description": "Frontend de gestion des partis politiques et remontée d'informations lors des élections présidentielles 2024 au Sénégal.",
+                  "genre": "Golob Soft",
+                  "keywords": "Vue.js, Quasar, Leaflet",
+                  "creator": {
+                    "@id": "https://okemamy.com/#organization"
+                  },
+                  "creativeWorkStatus": "Livré"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "Weebi",
+                  "description": "Application de caisse pour ventes, stock et comptes clients. Refonte du site (WordPress → Hugo) pour des performances accrues.",
+                  "genre": "Retail & caisse",
+                  "keywords": "Go, Hugo, Mobile",
+                  "creator": {
+                    "@id": "https://okemamy.com/#organization"
+                  },
+                  "creativeWorkStatus": "Livré"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "Plateforme RH — S2C Group",
+                  "description": "Gestion des CV, candidatures et processus internes. Scraping web et OCR pour l'extraction automatisée de données.",
+                  "genre": "Ressources humaines",
+                  "keywords": "Rails, Vue.js, OCR",
+                  "creator": {
+                    "@id": "https://okemamy.com/#organization"
+                  },
+                  "creativeWorkStatus": "Livré"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "ATNOS",
+                  "description": "Développement, maintenance et évolution des plateformes Profilplus et Orly Paris pour un acteur IT français.",
+                  "genre": "Services IT",
+                  "keywords": "Rails, Vue.js, PostgreSQL",
+                  "creator": {
+                    "@id": "https://okemamy.com/#organization"
+                  },
+                  "creativeWorkStatus": "Livré"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 11,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "Club Kossam / Club Thiossane",
+                  "description": "Plateforme e-commerce de livraison de fruits et légumes frais à domicile — développement et amélioration continue.",
+                  "genre": "E-commerce alimentaire",
+                  "keywords": "Node.js, Vue.js, Leaflet",
+                  "creator": {
+                    "@id": "https://okemamy.com/#organization"
+                  },
+                  "creativeWorkStatus": "Livré"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 12,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "Simplon Sénégal",
+                  "description": "Xam Ak Jang Tech (300+ élèves, 50 professeurs), Teggu Ci Tech (200+ étudiants), Référentes Digitales 3FPT (25 femmes). Mentorat sur projets web et mobile.",
+                  "genre": "Formation & mentorat",
+                  "keywords": "Laravel, Flutter, Agile",
+                  "creator": {
+                    "@id": "https://okemamy.com/#organization"
+                  },
+                  "creativeWorkStatus": "Livré"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 13,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "Energy Generation × D-CLIC",
+                  "description": "Formateur principal : parcours développement web et mobile pour 80 jeunes au Togo (HTML, CSS, JavaScript, Flutter, Agile/Scrum).",
+                  "genre": "Formation DWWM",
+                  "keywords": "Flutter, JavaScript, Agile",
+                  "creator": {
+                    "@id": "https://okemamy.com/#organization"
+                  },
+                  "creativeWorkStatus": "Livré"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 14,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "OIF — Programme D-CLIC",
+                  "description": "Mentorat technique et pédagogique à distance pour apprenants francophones (HTML5, CSS3, PHP) dans le cadre des REL.",
+                  "genre": "Mentor expert",
+                  "keywords": "Mentorat, OIF, REL",
+                  "creator": {
+                    "@id": "https://okemamy.com/#organization"
+                  },
+                  "creativeWorkStatus": "En cours"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 15,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "Startups accompagnées",
+                  "description": "Conseil en architecture, choix technologiques, code review et stratégie produit pour yoonema, mafalia et kiliya.",
+                  "genre": "Mentorat technique",
+                  "keywords": "Mentorat, Architecture, Produit",
+                  "creator": {
+                    "@id": "https://okemamy.com/#organization"
+                  },
+                  "creativeWorkStatus": "En cours"
+                }
+              }
+            ]
           }
         }
       ]
@@ -192,7 +444,7 @@
             </div>
             <p id="projects-count" class="font-mono text-xs uppercase tracking-wider text-ink/70" aria-live="polite"></p>
           </div>
-          <div id="projects-page-grid" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+          <div id="projects-page-grid" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"><!-- prerender:start --><article class="project-card group flex flex-col overflow-hidden rounded-[2rem] border border-line bg-cream transition duration-300 hover:-translate-y-1 hover:border-cobalt" data-category="mobile" data-status="progress"><div class="relative flex h-52 items-center justify-center overflow-hidden border-b border-line bg-paper p-8"><img src="images/services/web_mobile_design.png" alt="Institut Pasteur de Dakar" class="max-h-28 w-auto object-contain transition duration-500 group-hover:scale-105" loading="lazy"><span class="absolute left-4 top-4 rounded-full px-3 py-1 font-mono text-xs bg-sun text-ink">En cours</span></div><div class="flex flex-1 flex-col p-7"><p class="font-mono text-xs uppercase tracking-wider text-ink/70">Santé publique</p><h3 class="mt-2 text-2xl font-extrabold tracking-tight">Institut Pasteur de Dakar</h3><p class="mt-3 flex-1 text-ink/70">Applications web et mobiles pour la surveillance épidémiologique, les laboratoires et le transport d'échantillons, avec intégration des normes HPRIM.</p><div class="mt-6 flex flex-wrap gap-2"><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Flutter</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">NestJS</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Santé</span></div></div></article><article class="project-card group flex flex-col overflow-hidden rounded-[2rem] border border-line bg-cream transition duration-300 hover:-translate-y-1 hover:border-cobalt" data-category="mobile" data-status="done"><div class="relative flex h-52 items-center justify-center overflow-hidden border-b border-line bg-paper p-8"><img src="images/partners/tukkijamm.png" alt="Tukki Jamm" class="max-h-28 w-auto object-contain transition duration-500 group-hover:scale-105" loading="lazy"><span class="absolute left-4 top-4 rounded-full px-3 py-1 font-mono text-xs bg-cobalt text-white">Livré</span></div><div class="flex flex-1 flex-col p-7"><p class="font-mono text-xs uppercase tracking-wider text-ink/70">Mobilité · Covoiturage</p><h3 class="mt-2 text-2xl font-extrabold tracking-tight">Tukki Jamm</h3><p class="mt-3 flex-1 text-ink/70">Solution de covoiturage domicile-travail pour entreprises en Afrique de l'Ouest — web, Android et iOS. Pilotage technique d'une équipe de 8 personnes.</p><div class="mt-6 flex flex-wrap gap-2"><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Flutter</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Rails</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Next.js</span></div></div></article><article class="project-card group flex flex-col overflow-hidden rounded-[2rem] border border-line bg-cream transition duration-300 hover:-translate-y-1 hover:border-cobalt" data-category="web" data-status="done"><div class="relative flex h-52 items-center justify-center overflow-hidden border-b border-line bg-paper "><img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fyoonema.com/?w=800&h=500" alt="Yoonema" class="h-full w-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy"><span class="absolute left-4 top-4 rounded-full px-3 py-1 font-mono text-xs bg-cobalt text-white">Livré</span></div><div class="flex flex-1 flex-col p-7"><p class="font-mono text-xs uppercase tracking-wider text-ink/70">Marketplace · Made in Senegal</p><h3 class="mt-2 text-2xl font-extrabold tracking-tight">Yoonema</h3><p class="mt-3 flex-1 text-ink/70">Marketplace e-commerce dédiée aux producteurs et artisans sénégalais. Boutique vendeur, catalogue multi-catégories et parcours acheteur mobile-first.</p><div class="mt-6 flex flex-wrap gap-2"><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Rails</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Marketplace</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">E-commerce</span></div><a href="https://yoonema.com/" target="_blank" rel="noopener noreferrer" class="link-u mt-6 w-fit font-semibold">Voir le site →<span class="sr-only"> (nouvel onglet)</span></a></div></article><article class="project-card group flex flex-col overflow-hidden rounded-[2rem] border border-line bg-cream transition duration-300 hover:-translate-y-1 hover:border-cobalt" data-category="web" data-status="done"><div class="relative flex h-52 items-center justify-center overflow-hidden border-b border-line bg-paper p-8"><img src="images/partners/shopmeaway.png" alt="Shopmeaway" class="max-h-28 w-auto object-contain transition duration-500 group-hover:scale-105" loading="lazy"><span class="absolute left-4 top-4 rounded-full px-3 py-1 font-mono text-xs bg-cobalt text-white">Livré</span></div><div class="flex flex-1 flex-col p-7"><p class="font-mono text-xs uppercase tracking-wider text-ink/70">E-commerce</p><h3 class="mt-2 text-2xl font-extrabold tracking-tight">Shopmeaway</h3><p class="mt-3 flex-1 text-ink/70">Plateforme e-commerce desservant plus de 25 000 clients en Afrique. Conception, développement et amélioration continue en équipe.</p><div class="mt-6 flex flex-wrap gap-2"><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Rails</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Vue.js</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">E-commerce</span></div></div></article><article class="project-card group flex flex-col overflow-hidden rounded-[2rem] border border-line bg-cream transition duration-300 hover:-translate-y-1 hover:border-cobalt" data-category="mobile" data-status="done"><div class="relative flex h-52 items-center justify-center overflow-hidden border-b border-line bg-paper p-8"><img src="images/services/web_mobile_design.png" alt="SN Software" class="max-h-28 w-auto object-contain transition duration-500 group-hover:scale-105" loading="lazy"><span class="absolute left-4 top-4 rounded-full px-3 py-1 font-mono text-xs bg-cobalt text-white">Livré</span></div><div class="flex flex-1 flex-col p-7"><p class="font-mono text-xs uppercase tracking-wider text-ink/70">Secteurs public & agricole</p><h3 class="mt-2 text-2xl font-extrabold tracking-tight">SN Software</h3><p class="mt-3 flex-1 text-ink/70">Applications mobiles critiques multi-secteurs (défense, agriculture). Analyse des besoins métiers et architecture performante.</p><div class="mt-6 flex flex-wrap gap-2"><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Flutter</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">PostgreSQL</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Keycloak</span></div></div></article><article class="project-card group flex flex-col overflow-hidden rounded-[2rem] border border-line bg-cream transition duration-300 hover:-translate-y-1 hover:border-cobalt" data-category="web" data-status="done"><div class="relative flex h-52 items-center justify-center overflow-hidden border-b border-line bg-paper p-8"><img src="images/partners/respublica_logo.png" alt="Jenparle — Respublica Conseil" class="max-h-28 w-auto object-contain transition duration-500 group-hover:scale-105" loading="lazy"><span class="absolute left-4 top-4 rounded-full px-3 py-1 font-mono text-xs bg-cobalt text-white">Livré</span></div><div class="flex flex-1 flex-col p-7"><p class="font-mono text-xs uppercase tracking-wider text-ink/70">Concertation citoyenne</p><h3 class="mt-2 text-2xl font-extrabold tracking-tight">Jenparle — Respublica Conseil</h3><p class="mt-3 flex-1 text-ink/70">Développement et évolution de la plateforme de concertation et dialogue collaboratif. Authentification par filtrage IP et refonte UX.</p><div class="mt-6 flex flex-wrap gap-2"><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Rails</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">React</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">GraphQL</span></div></div></article><article class="project-card group flex flex-col overflow-hidden rounded-[2rem] border border-line bg-cream transition duration-300 hover:-translate-y-1 hover:border-cobalt" data-category="web" data-status="done"><div class="relative flex h-52 items-center justify-center overflow-hidden border-b border-line bg-paper p-8"><img src="images/page.png" alt="Plateforme électorale 2024" class="max-h-28 w-auto object-contain transition duration-500 group-hover:scale-105" loading="lazy"><span class="absolute left-4 top-4 rounded-full px-3 py-1 font-mono text-xs bg-cobalt text-white">Livré</span></div><div class="flex flex-1 flex-col p-7"><p class="font-mono text-xs uppercase tracking-wider text-ink/70">Golob Soft</p><h3 class="mt-2 text-2xl font-extrabold tracking-tight">Plateforme électorale 2024</h3><p class="mt-3 flex-1 text-ink/70">Frontend de gestion des partis politiques et remontée d'informations lors des élections présidentielles 2024 au Sénégal.</p><div class="mt-6 flex flex-wrap gap-2"><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Vue.js</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Quasar</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Leaflet</span></div></div></article><article class="project-card group flex flex-col overflow-hidden rounded-[2rem] border border-line bg-cream transition duration-300 hover:-translate-y-1 hover:border-cobalt" data-category="web" data-status="done"><div class="relative flex h-52 items-center justify-center overflow-hidden border-b border-line bg-paper p-8"><img src="images/partners/weebi.png" alt="Weebi" class="max-h-28 w-auto object-contain transition duration-500 group-hover:scale-105" loading="lazy"><span class="absolute left-4 top-4 rounded-full px-3 py-1 font-mono text-xs bg-cobalt text-white">Livré</span></div><div class="flex flex-1 flex-col p-7"><p class="font-mono text-xs uppercase tracking-wider text-ink/70">Retail & caisse</p><h3 class="mt-2 text-2xl font-extrabold tracking-tight">Weebi</h3><p class="mt-3 flex-1 text-ink/70">Application de caisse pour ventes, stock et comptes clients. Refonte du site (WordPress → Hugo) pour des performances accrues.</p><div class="mt-6 flex flex-wrap gap-2"><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Go</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Hugo</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Mobile</span></div></div></article><article class="project-card group flex flex-col overflow-hidden rounded-[2rem] border border-line bg-cream transition duration-300 hover:-translate-y-1 hover:border-cobalt" data-category="web" data-status="done"><div class="relative flex h-52 items-center justify-center overflow-hidden border-b border-line bg-paper p-8"><img src="images/services/web_mobile_design.png" alt="Plateforme RH — S2C Group" class="max-h-28 w-auto object-contain transition duration-500 group-hover:scale-105" loading="lazy"><span class="absolute left-4 top-4 rounded-full px-3 py-1 font-mono text-xs bg-cobalt text-white">Livré</span></div><div class="flex flex-1 flex-col p-7"><p class="font-mono text-xs uppercase tracking-wider text-ink/70">Ressources humaines</p><h3 class="mt-2 text-2xl font-extrabold tracking-tight">Plateforme RH — S2C Group</h3><p class="mt-3 flex-1 text-ink/70">Gestion des CV, candidatures et processus internes. Scraping web et OCR pour l'extraction automatisée de données.</p><div class="mt-6 flex flex-wrap gap-2"><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Rails</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Vue.js</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">OCR</span></div></div></article><article class="project-card group flex flex-col overflow-hidden rounded-[2rem] border border-line bg-cream transition duration-300 hover:-translate-y-1 hover:border-cobalt" data-category="web" data-status="done"><div class="relative flex h-52 items-center justify-center overflow-hidden border-b border-line bg-paper p-8"><img src="images/partners/atnos.svg" alt="ATNOS" class="max-h-28 w-auto object-contain transition duration-500 group-hover:scale-105" loading="lazy"><span class="absolute left-4 top-4 rounded-full px-3 py-1 font-mono text-xs bg-cobalt text-white">Livré</span></div><div class="flex flex-1 flex-col p-7"><p class="font-mono text-xs uppercase tracking-wider text-ink/70">Services IT</p><h3 class="mt-2 text-2xl font-extrabold tracking-tight">ATNOS</h3><p class="mt-3 flex-1 text-ink/70">Développement, maintenance et évolution des plateformes Profilplus et Orly Paris pour un acteur IT français.</p><div class="mt-6 flex flex-wrap gap-2"><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Rails</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Vue.js</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">PostgreSQL</span></div></div></article><article class="project-card group flex flex-col overflow-hidden rounded-[2rem] border border-line bg-cream transition duration-300 hover:-translate-y-1 hover:border-cobalt" data-category="web" data-status="done"><div class="relative flex h-52 items-center justify-center overflow-hidden border-b border-line bg-paper p-8"><img src="images/services/social_media.png" alt="Club Kossam / Club Thiossane" class="max-h-28 w-auto object-contain transition duration-500 group-hover:scale-105" loading="lazy"><span class="absolute left-4 top-4 rounded-full px-3 py-1 font-mono text-xs bg-cobalt text-white">Livré</span></div><div class="flex flex-1 flex-col p-7"><p class="font-mono text-xs uppercase tracking-wider text-ink/70">E-commerce alimentaire</p><h3 class="mt-2 text-2xl font-extrabold tracking-tight">Club Kossam / Club Thiossane</h3><p class="mt-3 flex-1 text-ink/70">Plateforme e-commerce de livraison de fruits et légumes frais à domicile — développement et amélioration continue.</p><div class="mt-6 flex flex-wrap gap-2"><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Node.js</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Vue.js</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Leaflet</span></div></div></article><article class="project-card group flex flex-col overflow-hidden rounded-[2rem] border border-line bg-cream transition duration-300 hover:-translate-y-1 hover:border-cobalt" data-category="formation" data-status="done"><div class="relative flex h-52 items-center justify-center overflow-hidden border-b border-line bg-paper p-8"><img src="images/partners/simplon_senegal.png" alt="Simplon Sénégal" class="max-h-28 w-auto object-contain transition duration-500 group-hover:scale-105" loading="lazy"><span class="absolute left-4 top-4 rounded-full px-3 py-1 font-mono text-xs bg-cobalt text-white">Livré</span></div><div class="flex flex-1 flex-col p-7"><p class="font-mono text-xs uppercase tracking-wider text-ink/70">Formation & mentorat</p><h3 class="mt-2 text-2xl font-extrabold tracking-tight">Simplon Sénégal</h3><p class="mt-3 flex-1 text-ink/70">Xam Ak Jang Tech (300+ élèves, 50 professeurs), Teggu Ci Tech (200+ étudiants), Référentes Digitales 3FPT (25 femmes). Mentorat sur projets web et mobile.</p><div class="mt-6 flex flex-wrap gap-2"><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Laravel</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Flutter</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Agile</span></div></div></article><article class="project-card group flex flex-col overflow-hidden rounded-[2rem] border border-line bg-cream transition duration-300 hover:-translate-y-1 hover:border-cobalt" data-category="formation" data-status="done"><div class="relative flex h-52 items-center justify-center overflow-hidden border-b border-line bg-paper p-8"><img src="images/partners/energy_generation.png" alt="Energy Generation × D-CLIC" class="max-h-28 w-auto object-contain transition duration-500 group-hover:scale-105" loading="lazy"><span class="absolute left-4 top-4 rounded-full px-3 py-1 font-mono text-xs bg-cobalt text-white">Livré</span></div><div class="flex flex-1 flex-col p-7"><p class="font-mono text-xs uppercase tracking-wider text-ink/70">Formation DWWM</p><h3 class="mt-2 text-2xl font-extrabold tracking-tight">Energy Generation × D-CLIC</h3><p class="mt-3 flex-1 text-ink/70">Formateur principal : parcours développement web et mobile pour 80 jeunes au Togo (HTML, CSS, JavaScript, Flutter, Agile/Scrum).</p><div class="mt-6 flex flex-wrap gap-2"><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Flutter</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">JavaScript</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Agile</span></div></div></article><article class="project-card group flex flex-col overflow-hidden rounded-[2rem] border border-line bg-cream transition duration-300 hover:-translate-y-1 hover:border-cobalt" data-category="formation" data-status="progress"><div class="relative flex h-52 items-center justify-center overflow-hidden border-b border-line bg-paper p-8"><img src="images/partners/simplon_senegal.png" alt="OIF — Programme D-CLIC" class="max-h-28 w-auto object-contain transition duration-500 group-hover:scale-105" loading="lazy"><span class="absolute left-4 top-4 rounded-full px-3 py-1 font-mono text-xs bg-sun text-ink">En cours</span></div><div class="flex flex-1 flex-col p-7"><p class="font-mono text-xs uppercase tracking-wider text-ink/70">Mentor expert</p><h3 class="mt-2 text-2xl font-extrabold tracking-tight">OIF — Programme D-CLIC</h3><p class="mt-3 flex-1 text-ink/70">Mentorat technique et pédagogique à distance pour apprenants francophones (HTML5, CSS3, PHP) dans le cadre des REL.</p><div class="mt-6 flex flex-wrap gap-2"><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Mentorat</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">OIF</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">REL</span></div></div></article><article class="project-card group flex flex-col overflow-hidden rounded-[2rem] border border-line bg-cream transition duration-300 hover:-translate-y-1 hover:border-cobalt" data-category="web" data-status="progress"><div class="relative flex h-52 items-center justify-center overflow-hidden border-b border-line bg-paper p-8"><img src="images/services/graphic_design.png" alt="Startups accompagnées" class="max-h-28 w-auto object-contain transition duration-500 group-hover:scale-105" loading="lazy"><span class="absolute left-4 top-4 rounded-full px-3 py-1 font-mono text-xs bg-sun text-ink">En cours</span></div><div class="flex flex-1 flex-col p-7"><p class="font-mono text-xs uppercase tracking-wider text-ink/70">Mentorat technique</p><h3 class="mt-2 text-2xl font-extrabold tracking-tight">Startups accompagnées</h3><p class="mt-3 flex-1 text-ink/70">Conseil en architecture, choix technologiques, code review et stratégie produit pour yoonema, mafalia et kiliya.</p><div class="mt-6 flex flex-wrap gap-2"><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Mentorat</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Architecture</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Produit</span></div></div></article><!-- prerender:end --></div>
         </div>
       </section>
 
@@ -202,10 +454,13 @@
             <h2 class="max-w-[14ch] text-4xl font-extrabold leading-[1] tracking-tightest text-cobalt sm:text-6xl" data-i18n="portfolio.ctaTitle">Un projet en tête ?</h2>
             <p class="mt-6 max-w-xl text-xl text-ink" data-i18n="portfolio.ctaSubtitle">Discutons de votre prochaine réalisation avec l'équipe Okemamy.</p>
           </div>
+          <div class="flex flex-wrap gap-3">
+          <a data-wa="cta" href="https://wa.me/221788267676?text=Bonjour%20Okemamy%2C%20j%27aimerais%20discuter%20d%27un%20projet." target="_blank" rel="noopener noreferrer" class="inline-flex h-16 w-fit items-center gap-3 rounded-full bg-ink px-8 text-lg font-semibold text-white transition hover:bg-white hover:text-ink"><svg class="h-6 w-6 text-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span data-i18n="home.wa.cta">Écrire sur WhatsApp</span><span class="sr-only" data-i18n="home.newTab"> (nouvel onglet)</span></a>
           <a href="mailto:contact@okemamy.com" class="group inline-flex h-16 w-fit items-center gap-3 rounded-full bg-cobalt px-8 text-lg font-semibold text-white transition hover:bg-white hover:text-ink">
             <span data-i18n="portfolio.ctaButton">Nous contacter</span>
             <svg class="h-5 w-5 transition group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
+          </div>
         </div>
       </section>
     </main>
@@ -238,6 +493,7 @@
               <h2 class="font-mono text-xs uppercase tracking-wider text-white/70" data-i18n="footer.contact">Contact</h2>
               <ul class="mt-3 space-y-3">
               <li><a href="mailto:contact@okemamy.com" class="link-u text-white/80 hover:text-white">contact@okemamy.com</a></li>
+              <li><a data-wa="footer" href="https://wa.me/221788267676?text=Bonjour%20Okemamy%2C%20j%27aimerais%20discuter%20d%27un%20projet." target="_blank" rel="noopener noreferrer" class="link-u text-white/80 hover:text-white">WhatsApp · +221 78 826 76 76<span class="sr-only" data-i18n="home.newTab"> (nouvel onglet)</span></a></li>
               <li><a href="tel:+221776857298" class="link-u text-white/80 hover:text-white" data-i18n="contact.phoneValue">+221 77 685 72 98</a></li>
               <li><a href="https://www.linkedin.com/company/okemamy/" target="_blank" rel="noopener noreferrer" class="link-u text-white/80 hover:text-white">LinkedIn<span class="sr-only" data-i18n="home.newTab"> (nouvel onglet)</span></a></li>
             </ul>
@@ -251,6 +507,11 @@
         </div>
       </div>
     </footer>
+
+    <!-- WhatsApp floating CTA -->
+    <aside aria-label="WhatsApp">
+      <a data-wa="float" href="https://wa.me/221788267676?text=Bonjour%20Okemamy%2C%20j%27aimerais%20discuter%20d%27un%20projet." target="_blank" rel="noopener noreferrer" class="wa-float fixed bottom-4 right-4 z-40 inline-flex h-14 min-w-14 items-center justify-center gap-2 rounded-full bg-wa px-4 font-semibold text-ink shadow-lg shadow-ink/20 ring-4 ring-white transition hover:-translate-y-0.5 hover:bg-wa-dark sm:bottom-6 sm:right-6 sm:px-5"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span class="sr-only sm:not-sr-only" data-i18n="home.wa.short">WhatsApp</span><span class="sr-only" data-i18n="home.newTab"> (nouvel onglet)</span></a>
+    </aside>
 
     <script src="projects.js"></script>
     <script src="i18n.js"></script>
@@ -286,6 +547,13 @@
       };
       window.addEventListener('scroll', onScroll, { passive: true });
       onScroll();
+    </script>
+
+    <script>
+      document.addEventListener('click', (e) => {
+        const a = e.target.closest('a[data-wa]');
+        if (a && typeof gtag === 'function') gtag('event', 'whatsapp_click', { link_location: a.dataset.wa });
+      });
     </script>
   </body>
 </html>

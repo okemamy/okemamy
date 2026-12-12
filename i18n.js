@@ -5,8 +5,8 @@ const I18N = {
   strings: {
     fr: {
       meta: {
-        title: 'Okemamy — Groupe Digital & Agriculture (Dakar, Sénégal)',
-        description: 'Okemamy est un groupe africain aux savoir-faire complémentaires — technologie (web, mobile, design, formation) et agriculture (bissap) — basé à Dakar, au Sénégal.',
+        title: 'Okemamy — Agence web & mobile et agriculture à Dakar, Sénégal',
+        description: 'Okemamy, groupe basé à Dakar : développement web et mobile, design, formation numérique et filière bissap. 50+ projets livrés en Afrique. WhatsApp : +221 78 826 76 76.',
         ogSiteName: 'Groupe Okemamy'
       },
       nav: {
@@ -24,7 +24,7 @@ const I18N = {
         lang: 'Choisir la langue'
       },
       metaRealisations: {
-        title: 'Réalisations — Portfolio du pôle Digital | Groupe Okemamy',
+        title: 'Réalisations web & mobile à Dakar — Portfolio Okemamy',
         description: 'Portfolio du pôle Digital & Technologie du groupe Okemamy : web, mobile, design et social media pour nos clients en Afrique.'
       },
       hero: {
@@ -123,6 +123,13 @@ const I18N = {
         }
       },
       home: {
+        wa: {
+          short: 'WhatsApp',
+          cta: 'Écrire sur WhatsApp',
+          label: 'WhatsApp',
+          aria: 'Discuter avec Okemamy sur WhatsApp (nouvel onglet)',
+          message: "Bonjour Okemamy, j'aimerais discuter d'un projet."
+        },
         "navCta": "Parlons projet",
         "skip": "Aller au contenu",
         "newTab": " (nouvel onglet)",
@@ -247,7 +254,7 @@ const I18N = {
           "q5": "Que fait le pôle Agriculture ?",
           "a5": "Il cultive, transforme et valorise le bissap (hibiscus), en structurant des filières courtes, responsables et traçables au Sénégal.",
           "q6": "Comment démarrer un projet avec vous ?",
-          "a6": "Écrivez-nous à contact@okemamy.com ou appelez le +221 77 685 72 98. Nous organisons un premier échange pour comprendre vos besoins et vous proposer une approche adaptée."
+          "a6": "Écrivez-nous sur WhatsApp au +221 78 826 76 76, à contact@okemamy.com, ou appelez le +221 77 685 72 98. Nous organisons un premier échange pour comprendre vos besoins et vous proposer une approche adaptée."
         },
         "contact": {
           "label": "07 — Contact"
@@ -311,8 +318,8 @@ const I18N = {
     },
     en: {
       meta: {
-        title: 'Okemamy — Digital & Agriculture group (Dakar, Senegal)',
-        description: 'Okemamy is an African group with complementary expertise — technology (web, mobile, design, training) and agriculture (bissap) — based in Dakar, Senegal.',
+        title: 'Okemamy — Web & mobile agency and agriculture in Dakar, Senegal',
+        description: 'Okemamy, a Dakar-based group: web and mobile development, design, digital training and a bissap value chain. 50+ projects delivered in Africa. WhatsApp: +221 78 826 76 76.',
         ogSiteName: 'Okemamy Group'
       },
       nav: {
@@ -330,7 +337,7 @@ const I18N = {
         lang: 'Choose language'
       },
       metaRealisations: {
-        title: 'Work — Digital pillar portfolio | Okemamy Group',
+        title: 'Web & mobile work from Dakar — Okemamy portfolio',
         description: 'Portfolio of the Digital & Technology pillar of Okemamy Group: web, mobile, design, and social media projects delivered across Africa.'
       },
       hero: {
@@ -429,6 +436,13 @@ const I18N = {
         }
       },
       home: {
+        wa: {
+          short: 'WhatsApp',
+          cta: 'Message us on WhatsApp',
+          label: 'WhatsApp',
+          aria: 'Chat with Okemamy on WhatsApp (opens in a new tab)',
+          message: "Hello Okemamy, I'd like to discuss a project."
+        },
         "navCta": "Let's talk",
         "skip": "Skip to content",
         "newTab": " (opens in a new tab)",
@@ -553,7 +567,7 @@ const I18N = {
           "q5": "What does the Agriculture pillar do?",
           "a5": "It grows, processes and markets bissap (hibiscus), building short, responsible and traceable value chains in Senegal.",
           "q6": "How do we start a project with you?",
-          "a6": "Email contact@okemamy.com or call +221 77 685 72 98. We'll set up a first conversation to understand your needs and suggest the right approach."
+          "a6": "Message us on WhatsApp at +221 78 826 76 76, email contact@okemamy.com, or call +221 77 685 72 98. We'll set up a first conversation to understand your needs and suggest the right approach."
         },
         "contact": {
           "label": "07 — Contact"
@@ -699,6 +713,13 @@ const I18N = {
     const navToggle = document.getElementById('nav-toggle');
     if (navToggle?.getAttribute('aria-expanded') !== 'true') {
       navToggle?.setAttribute('aria-label', t.nav.open);
+    }
+
+    const waMsg = t.home?.wa?.message;
+    if (waMsg) {
+      document.querySelectorAll('a[data-wa]').forEach((a) => {
+        a.href = `https://wa.me/221788267676?text=${encodeURIComponent(waMsg)}`;
+      });
     }
 
     if (typeof Projects !== 'undefined') {

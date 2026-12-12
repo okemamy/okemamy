@@ -21,6 +21,7 @@
             colors: {
               // Okemamy brand: blue #1e3c94, orange #f47f21, yellow #f8c561
               ink: '#14204a',
+              wa: { DEFAULT: '#25D366', dark: '#1ebe5b' },
               paper: '#f5f7fc',
               cream: '#ffffff',
               line: '#dde3f0',
@@ -55,6 +56,7 @@
         .js .reveal { opacity: 1; transform: none; transition: none; }
         .marquee { animation: none; }
       }
+      @media print { .wa-float { display: none !important; } }
     </style>
 
     <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
@@ -67,10 +69,10 @@
     <meta name="msapplication-config" content="images/favicon/browserconfig.xml">
     <meta name="theme-color" content="#1e3c94">
 
-    <title>Okemamy — Groupe Digital & Agriculture (Dakar, Sénégal)</title>
-    <meta name="title" content="Okemamy — Groupe Digital & Agriculture (Dakar, Sénégal)">
-    <meta name="description" content="Okemamy est un groupe africain aux savoir-faire complémentaires — technologie (web, mobile, design, formation) et agriculture (bissap) — basé à Dakar, au Sénégal.">
-    <meta name="keywords" content="groupe Okemamy, Okemamy Dakar, Okemamy Sénégal, agence digitale Sénégal, développement web Afrique, application mobile, design graphique, formation numérique, bissap Sénégal, agriculture Afrique, filière bissap, hibiscus">
+    <title>Okemamy — Agence web & mobile et agriculture à Dakar, Sénégal</title>
+    <meta name="title" content="Okemamy — Agence web & mobile et agriculture à Dakar, Sénégal">
+    <meta name="description" content="Okemamy, groupe basé à Dakar : développement web et mobile, design, formation numérique et filière bissap. 50+ projets livrés en Afrique. WhatsApp : +221 78 826 76 76.">
+    <meta name="keywords" content="agence web Dakar, agence digitale Sénégal, développement application mobile Dakar, développeur Flutter Sénégal, création site web Dakar, formation développement web Sénégal, groupe Okemamy, Okemamy Dakar, Okemamy Sénégal, agence digitale Sénégal, développement web Afrique, application mobile, design graphique, formation numérique, bissap Sénégal, agriculture Afrique, filière bissap, hibiscus">
     <meta name="author" content="Okemamy">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="googlebot" content="index, follow">
@@ -80,10 +82,11 @@
     <meta name="ICBM" content="14.7167, -17.4677">
 
     <link rel="canonical" href="https://okemamy.com/">
+    <link rel="alternate" type="text/markdown" title="Okemamy — résumé pour les IA" href="https://okemamy.com/llms.txt">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://okemamy.com/">
-    <meta property="og:title" content="Okemamy — Groupe Digital & Agriculture (Dakar, Sénégal)">
+    <meta property="og:title" content="Okemamy — Agence web & mobile et agriculture à Dakar, Sénégal">
     <meta property="og:description" content="Groupe africain aux savoir-faire complémentaires : technologie et agriculture (bissap). Basé à Dakar, au Sénégal.">
     <meta property="og:image" content="https://okemamy.com/images/logo.png">
     <meta property="og:image:secure_url" content="https://okemamy.com/images/logo.png">
@@ -97,7 +100,7 @@
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://okemamy.com/">
-    <meta name="twitter:title" content="Okemamy — Groupe Digital & Agriculture (Dakar, Sénégal)">
+    <meta name="twitter:title" content="Okemamy — Agence web & mobile et agriculture à Dakar, Sénégal">
     <meta name="twitter:description" content="Groupe africain aux savoir-faire complémentaires — technologie et agriculture (bissap). Dakar, Sénégal.">
     <meta name="twitter:image" content="https://okemamy.com/images/logo.png">
     <meta name="twitter:image:alt" content="Okemamy — Groupe Digital & Agriculture">
@@ -130,18 +133,43 @@
             "height": 512
           },
           "image": "https://okemamy.com/images/logo.png",
-          "description": "Groupe africain basé à Dakar (Sénégal), aux savoir-faire complémentaires : digital & technologie (web, mobile, design, formation) et agriculture (culture et production de bissap).",
+          "description": "Okemamy est un groupe basé à Dakar (Sénégal) avec deux pôles : Digital & Technologie (développement web et mobile, design, social media, formation numérique — plus de 50 projets livrés et 1 350 apprenants formés) et Agriculture (culture, transformation et valorisation du bissap).",
           "email": "contact@okemamy.com",
           "telephone": "+221776857298",
           "foundingDate": "2018",
-          "areaServed": ["SN", "CI", "TG", "Africa"],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "Sénégal"
+            },
+            {
+              "@type": "Country",
+              "name": "Côte d'Ivoire"
+            },
+            {
+              "@type": "Country",
+              "name": "Togo"
+            },
+            {
+              "@type": "Place",
+              "name": "Afrique francophone"
+            }
+          ],
           "knowsAbout": [
-            "Web development",
-            "Mobile development",
-            "Graphic design",
-            "Digital training",
-            "Bissap (hibiscus) farming",
-            "African agriculture"
+            "Développement web",
+            "Développement d'applications mobiles",
+            "Flutter",
+            "Ruby on Rails",
+            "NestJS",
+            "Next.js",
+            "Vue.js",
+            "Design UI/UX",
+            "Identité visuelle",
+            "Gestion des réseaux sociaux",
+            "Formation au développement web",
+            "Transformation numérique en Afrique",
+            "Culture du bissap (hibiscus)",
+            "Filière agricole au Sénégal"
           ],
           "address": {
             "@type": "PostalAddress",
@@ -161,20 +189,54 @@
               }
             }
           ],
-          "contactPoint": [{
-            "@type": "ContactPoint",
-            "telephone": "+221776857298",
-            "email": "contact@okemamy.com",
-            "contactType": "customer service",
-            "areaServed": ["SN", "Africa"],
-            "availableLanguage": ["French", "English"]
-          }],
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "telephone": "+221776857298",
+              "email": "contact@okemamy.com",
+              "contactType": "customer service",
+              "areaServed": [
+                "SN",
+                "Africa"
+              ],
+              "availableLanguage": [
+                "French",
+                "English"
+              ]
+            },
+            {
+              "@type": "ContactPoint",
+              "telephone": "+221788267676",
+              "contactType": "sales",
+              "url": "https://wa.me/221788267676",
+              "name": "WhatsApp",
+              "areaServed": [
+                "SN",
+                "CI",
+                "TG",
+                "Africa"
+              ],
+              "availableLanguage": [
+                "French",
+                "English"
+              ]
+            }
+          ],
           "sameAs": [
             "https://www.linkedin.com/company/okemamy/"
-          ]
+          ],
+          "alternateName": [
+            "Groupe Okemamy",
+            "Okemamy Group"
+          ],
+          "slogan": "Nous bâtissons le numérique et cultivons l'avenir de l'Afrique.",
+          "foundingLocation": {
+            "@type": "Place",
+            "name": "Dakar, Sénégal"
+          }
         },
         {
-          "@type": "LocalBusiness",
+          "@type": "ProfessionalService",
           "@id": "https://okemamy.com/#localbusiness",
           "name": "Okemamy",
           "url": "https://okemamy.com/",
@@ -193,30 +255,94 @@
             "latitude": 14.7167,
             "longitude": -17.4677
           },
-          "openingHoursSpecification": [{
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-            "opens": "09:00",
-            "closes": "18:00"
-          }]
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+              ],
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          ],
+          "parentOrganization": {
+            "@id": "https://okemamy.com/#organization"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "Sénégal"
+            },
+            {
+              "@type": "Country",
+              "name": "Côte d'Ivoire"
+            },
+            {
+              "@type": "Country",
+              "name": "Togo"
+            },
+            {
+              "@type": "Place",
+              "name": "Afrique francophone"
+            }
+          ],
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "telephone": "+221788267676",
+              "contactType": "sales",
+              "url": "https://wa.me/221788267676",
+              "name": "WhatsApp",
+              "areaServed": [
+                "SN",
+                "CI",
+                "TG",
+                "Africa"
+              ],
+              "availableLanguage": [
+                "French",
+                "English"
+              ]
+            }
+          ],
+          "description": "Agence de développement web et mobile, design et formation numérique à Dakar, Sénégal.",
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Sicap+Foire+Dakar"
         },
         {
           "@type": "WebSite",
           "@id": "https://okemamy.com/#website",
           "url": "https://okemamy.com/",
           "name": "Okemamy",
-          "publisher": { "@id": "https://okemamy.com/#organization" },
-          "inLanguage": ["fr-FR", "en-US"]
+          "publisher": {
+            "@id": "https://okemamy.com/#organization"
+          },
+          "inLanguage": [
+            "fr-FR",
+            "en-US"
+          ]
         },
         {
           "@type": "WebPage",
           "@id": "https://okemamy.com/#webpage",
           "url": "https://okemamy.com/",
           "name": "Okemamy — Groupe Digital & Agriculture (Dakar, Sénégal)",
-          "isPartOf": { "@id": "https://okemamy.com/#website" },
-          "about": { "@id": "https://okemamy.com/#organization" },
+          "isPartOf": {
+            "@id": "https://okemamy.com/#website"
+          },
+          "about": {
+            "@id": "https://okemamy.com/#organization"
+          },
           "description": "Groupe africain aux savoir-faire complémentaires — Digital & Technologie et Agriculture (bissap) — basé à Dakar, au Sénégal.",
-          "inLanguage": "fr-FR"
+          "inLanguage": "fr-FR",
+          "dateModified": "2026-12-12",
+          "primaryImageOfPage": "https://okemamy.com/images/logo.png",
+          "mainEntity": {
+            "@id": "https://okemamy.com/#faq"
+          }
         },
         {
           "@type": "ItemList",
@@ -229,8 +355,13 @@
                 "@type": "Service",
                 "name": "Développement web & mobile",
                 "description": "Création d'applications web et mobiles sur mesure, adaptées à vos besoins et aux dernières technologies.",
-                "provider": { "@id": "https://okemamy.com/#organization" },
-                "areaServed": ["SN", "Africa"]
+                "provider": {
+                  "@id": "https://okemamy.com/#organization"
+                },
+                "areaServed": [
+                  "SN",
+                  "Africa"
+                ]
               }
             },
             {
@@ -240,8 +371,13 @@
                 "@type": "Service",
                 "name": "Design graphique",
                 "description": "Conception graphique créative et professionnelle pour renforcer votre identité visuelle et votre image de marque.",
-                "provider": { "@id": "https://okemamy.com/#organization" },
-                "areaServed": ["SN", "Africa"]
+                "provider": {
+                  "@id": "https://okemamy.com/#organization"
+                },
+                "areaServed": [
+                  "SN",
+                  "Africa"
+                ]
               }
             },
             {
@@ -251,8 +387,15 @@
                 "@type": "Service",
                 "name": "Médias sociaux",
                 "description": "Gestion et stratégie sur les réseaux sociaux pour augmenter votre visibilité et engager votre audience.",
-                "provider": { "@id": "https://okemamy.com/#organization" },
-                "areaServed": ["SN", "CI", "TG", "Africa"]
+                "provider": {
+                  "@id": "https://okemamy.com/#organization"
+                },
+                "areaServed": [
+                  "SN",
+                  "CI",
+                  "TG",
+                  "Africa"
+                ]
               }
             },
             {
@@ -262,8 +405,70 @@
                 "@type": "Service",
                 "name": "Production de bissap (hibiscus)",
                 "description": "Culture, séchage et conditionnement du bissap issu d'une filière agricole responsable en Afrique.",
-                "provider": { "@id": "https://okemamy.com/#organization" },
-                "areaServed": ["SN", "CI", "TG", "Africa"]
+                "provider": {
+                  "@id": "https://okemamy.com/#organization"
+                },
+                "areaServed": [
+                  "SN",
+                  "CI",
+                  "TG",
+                  "Africa"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://okemamy.com/#faq",
+          "inLanguage": "fr-FR",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Quels types de projets accompagnez-vous ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Applications web et mobiles, marketplaces, plateformes institutionnelles et outils métiers — dans la santé, la mobilité, l'e-commerce ou l'éducation. Nous intervenons sur un nouveau produit comme sur un produit existant."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Travaillez-vous avec des clients hors du Sénégal ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui. Basés à Dakar, nous intervenons aussi au Togo, en Côte d'Ivoire et auprès de partenaires dans toute l'Afrique francophone, en présentiel ou à distance."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quelles technologies utilisez-vous ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Principalement Flutter pour le mobile, Ruby on Rails, NestJS et Node.js côté serveur, Next.js et Vue.js côté web. Nous choisissons la stack en fonction de votre contexte, pas l'inverse."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Proposez-vous des formations ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui. Avec des partenaires comme Simplon, l'OIF (D-CLIC) ou Energy Generation, nous avons formé plus de 1 350 apprenants. Nous pouvons aussi former vos équipes internes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Que fait le pôle Agriculture ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il cultive, transforme et valorise le bissap (hibiscus), en structurant des filières courtes, responsables et traçables au Sénégal."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Comment démarrer un projet avec vous ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Écrivez-nous sur WhatsApp au +221 78 826 76 76, à contact@okemamy.com, ou appelez le +221 77 685 72 98. Nous organisons un premier échange pour comprendre vos besoins et vous proposer une approche adaptée."
               }
             }
           ]
@@ -326,6 +531,7 @@
                   <span data-i18n="hero.ctaContact">Nous contacter</span>
                   <svg class="h-5 w-5 transition group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
                 </a>
+                <a data-wa="hero" href="https://wa.me/221788267676?text=Bonjour%20Okemamy%2C%20j%27aimerais%20discuter%20d%27un%20projet." target="_blank" rel="noopener noreferrer" class="inline-flex h-14 items-center gap-3 rounded-full bg-wa px-7 text-base font-semibold text-ink transition hover:bg-wa-dark"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span data-i18n="home.wa.short">WhatsApp</span><span class="sr-only" data-i18n="home.newTab"> (nouvel onglet)</span></a>
                 <a href="realisations.html" class="inline-flex h-14 items-center rounded-full border-2 border-cobalt px-7 text-base font-semibold transition hover:bg-cobalt hover:text-white" data-i18n="portfolio.viewAll">Voir toutes les réalisations</a>
               </div>
               <a href="mailto:contact@okemamy.com" class="link-u font-mono text-sm">contact@okemamy.com</a>
@@ -393,7 +599,7 @@
               Startups, entreprises et institutions nous confient leurs produits les plus critiques.
             </h2>
           </div>
-          <ul id="projects-home-list" class="mt-14 border-t border-cobalt"></ul>
+          <ul id="projects-home-list" class="mt-14 border-t border-cobalt"><!-- prerender:start --><li class="reveal is-visible row-hover group grid gap-4 border-b border-line py-8 hover:bg-cream lg:grid-cols-12 lg:items-baseline lg:gap-8 lg:px-4"><span class="font-mono text-sm text-ink/70 lg:col-span-1">01</span><div class="lg:col-span-4"><h3 class="text-xl font-extrabold tracking-tight sm:text-2xl">Institut Pasteur de Dakar</h3><p class="mt-2 text-sm font-medium text-ink/70">Santé publique</p></div><p class="text-ink/75 lg:col-span-4">Applications web et mobiles pour la surveillance épidémiologique, les laboratoires et le transport d'échantillons, avec intégration des normes HPRIM.</p><div class="flex flex-wrap items-center gap-2 lg:col-span-3 lg:justify-end"><span class="rounded-full px-3 py-1 font-mono text-xs bg-sun text-ink">En cours</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Flutter</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">NestJS</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Santé</span></div></li><li class="reveal is-visible row-hover group grid gap-4 border-b border-line py-8 hover:bg-cream lg:grid-cols-12 lg:items-baseline lg:gap-8 lg:px-4"><span class="font-mono text-sm text-ink/70 lg:col-span-1">02</span><div class="lg:col-span-4"><h3 class="text-xl font-extrabold tracking-tight sm:text-2xl">Tukki Jamm</h3><p class="mt-2 text-sm font-medium text-ink/70">Mobilité · Covoiturage</p></div><p class="text-ink/75 lg:col-span-4">Solution de covoiturage domicile-travail pour entreprises en Afrique de l'Ouest — web, Android et iOS. Pilotage technique d'une équipe de 8 personnes.</p><div class="flex flex-wrap items-center gap-2 lg:col-span-3 lg:justify-end"><span class="rounded-full px-3 py-1 font-mono text-xs bg-cobalt text-white">Livré</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Flutter</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Rails</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Next.js</span></div></li><li class="reveal is-visible row-hover group grid gap-4 border-b border-line py-8 hover:bg-cream lg:grid-cols-12 lg:items-baseline lg:gap-8 lg:px-4"><span class="font-mono text-sm text-ink/70 lg:col-span-1">03</span><div class="lg:col-span-4"><h3 class="text-xl font-extrabold tracking-tight sm:text-2xl"><a href="https://yoonema.com/" target="_blank" rel="noopener noreferrer" class="link-u">Yoonema <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span></a></h3><p class="mt-2 text-sm font-medium text-ink/70">Marketplace · Made in Senegal</p></div><p class="text-ink/75 lg:col-span-4">Marketplace e-commerce dédiée aux producteurs et artisans sénégalais. Boutique vendeur, catalogue multi-catégories et parcours acheteur mobile-first.</p><div class="flex flex-wrap items-center gap-2 lg:col-span-3 lg:justify-end"><span class="rounded-full px-3 py-1 font-mono text-xs bg-cobalt text-white">Livré</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Rails</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Marketplace</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">E-commerce</span></div></li><li class="reveal is-visible row-hover group grid gap-4 border-b border-line py-8 hover:bg-cream lg:grid-cols-12 lg:items-baseline lg:gap-8 lg:px-4"><span class="font-mono text-sm text-ink/70 lg:col-span-1">04</span><div class="lg:col-span-4"><h3 class="text-xl font-extrabold tracking-tight sm:text-2xl">Shopmeaway</h3><p class="mt-2 text-sm font-medium text-ink/70">E-commerce</p></div><p class="text-ink/75 lg:col-span-4">Plateforme e-commerce desservant plus de 25 000 clients en Afrique. Conception, développement et amélioration continue en équipe.</p><div class="flex flex-wrap items-center gap-2 lg:col-span-3 lg:justify-end"><span class="rounded-full px-3 py-1 font-mono text-xs bg-cobalt text-white">Livré</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Rails</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Vue.js</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">E-commerce</span></div></li><li class="reveal is-visible row-hover group grid gap-4 border-b border-line py-8 hover:bg-cream lg:grid-cols-12 lg:items-baseline lg:gap-8 lg:px-4"><span class="font-mono text-sm text-ink/70 lg:col-span-1">05</span><div class="lg:col-span-4"><h3 class="text-xl font-extrabold tracking-tight sm:text-2xl">SN Software</h3><p class="mt-2 text-sm font-medium text-ink/70">Secteurs public & agricole</p></div><p class="text-ink/75 lg:col-span-4">Applications mobiles critiques multi-secteurs (défense, agriculture). Analyse des besoins métiers et architecture performante.</p><div class="flex flex-wrap items-center gap-2 lg:col-span-3 lg:justify-end"><span class="rounded-full px-3 py-1 font-mono text-xs bg-cobalt text-white">Livré</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Flutter</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">PostgreSQL</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Keycloak</span></div></li><li class="reveal is-visible row-hover group grid gap-4 border-b border-line py-8 hover:bg-cream lg:grid-cols-12 lg:items-baseline lg:gap-8 lg:px-4"><span class="font-mono text-sm text-ink/70 lg:col-span-1">06</span><div class="lg:col-span-4"><h3 class="text-xl font-extrabold tracking-tight sm:text-2xl">Jenparle — Respublica Conseil</h3><p class="mt-2 text-sm font-medium text-ink/70">Concertation citoyenne</p></div><p class="text-ink/75 lg:col-span-4">Développement et évolution de la plateforme de concertation et dialogue collaboratif. Authentification par filtrage IP et refonte UX.</p><div class="flex flex-wrap items-center gap-2 lg:col-span-3 lg:justify-end"><span class="rounded-full px-3 py-1 font-mono text-xs bg-cobalt text-white">Livré</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Rails</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">React</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">GraphQL</span></div></li><li class="reveal is-visible row-hover group grid gap-4 border-b border-line py-8 hover:bg-cream lg:grid-cols-12 lg:items-baseline lg:gap-8 lg:px-4"><span class="font-mono text-sm text-ink/70 lg:col-span-1">07</span><div class="lg:col-span-4"><h3 class="text-xl font-extrabold tracking-tight sm:text-2xl">Plateforme électorale 2024</h3><p class="mt-2 text-sm font-medium text-ink/70">Golob Soft</p></div><p class="text-ink/75 lg:col-span-4">Frontend de gestion des partis politiques et remontée d'informations lors des élections présidentielles 2024 au Sénégal.</p><div class="flex flex-wrap items-center gap-2 lg:col-span-3 lg:justify-end"><span class="rounded-full px-3 py-1 font-mono text-xs bg-cobalt text-white">Livré</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Vue.js</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Quasar</span><span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">Leaflet</span></div></li><!-- prerender:end --></ul>
           <div class="mt-10 flex justify-end">
             <a href="realisations.html" class="group inline-flex items-center gap-2 text-lg font-semibold">
               <span class="link-u" data-i18n="portfolio.viewAll">Voir toutes les réalisations</span>
@@ -634,14 +840,14 @@
             </details>
             <details class="group py-6">
               <summary class="flex items-start justify-between gap-6 text-lg font-bold tracking-tight sm:text-xl"><span data-i18n="home.faq.q6">Comment démarrer un projet avec vous ?</span><span aria-hidden="true" class="faq-icon mt-1 text-3xl font-light leading-none transition">+</span></summary>
-              <p class="mt-4 max-w-2xl text-lg text-ink/70" data-i18n="home.faq.a6">Écrivez-nous à contact@okemamy.com ou appelez le +221 77 685 72 98. Nous organisons un premier échange pour comprendre vos besoins et vous proposer une approche adaptée.</p>
+              <p class="mt-4 max-w-2xl text-lg text-ink/70" data-i18n="home.faq.a6">Écrivez-nous sur WhatsApp au +221 78 826 76 76, à contact@okemamy.com, ou appelez le +221 77 685 72 98. Nous organisons un premier échange pour comprendre vos besoins et vous proposer une approche adaptée.</p>
             </details>
           </div>
         </div>
       </section>
 
       <!-- Contact CTA -->
-      <section id="contact" class="bg-accent py-20 text-ink sm:py-28">
+      <section id="contact" class="bg-accent py-16 text-ink sm:py-20 lg:py-24">
         <div class="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
           <p class="font-mono text-xs uppercase tracking-[0.18em] text-ink" data-i18n="home.contact.label">07 — Contact</p>
           <h2 class="mt-6 max-w-[14ch] text-4xl font-extrabold leading-[1] tracking-tightest text-cobalt sm:text-6xl lg:text-7xl" data-i18n="portfolio.ctaTitle">Un projet en tête ?</h2>
@@ -649,7 +855,14 @@
             contact@okemamy.com
             <svg class="hidden h-10 w-10 shrink-0 transition group-hover:translate-x-2 sm:block" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
-          <dl class="mt-12 grid gap-8 border-t border-ink/30 pt-10 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="mt-8">
+            <a data-wa="contact" href="https://wa.me/221788267676?text=Bonjour%20Okemamy%2C%20j%27aimerais%20discuter%20d%27un%20projet." target="_blank" rel="noopener noreferrer" class="group inline-flex h-16 items-center gap-3 rounded-full bg-ink px-8 text-lg font-semibold text-white transition hover:bg-cobalt"><svg class="h-6 w-6 text-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span data-i18n="home.wa.cta">Écrire sur WhatsApp</span><span class="sr-only" data-i18n="home.newTab"> (nouvel onglet)</span></a>
+          </div>
+          <dl class="mt-12 grid gap-8 border-t border-ink/30 pt-10 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+            <div>
+              <dt class="font-mono text-xs uppercase tracking-wider text-ink" data-i18n="home.wa.label">WhatsApp</dt>
+              <dd class="mt-2 text-lg font-semibold"><a data-wa="contact-number" href="https://wa.me/221788267676?text=Bonjour%20Okemamy%2C%20j%27aimerais%20discuter%20d%27un%20projet." target="_blank" rel="noopener noreferrer" class="link-u">+221 78 826 76 76<span class="sr-only" data-i18n="home.newTab"> (nouvel onglet)</span></a></dd>
+            </div>
             <div>
               <dt class="font-mono text-xs uppercase tracking-wider text-ink" data-i18n="contact.phoneLabel">Téléphone</dt>
               <dd class="mt-2 text-lg font-semibold"><a href="tel:+221776857298" class="link-u" data-i18n="contact.phoneValue">+221 77 685 72 98</a></dd>
@@ -699,6 +912,7 @@
               <h2 class="font-mono text-xs uppercase tracking-wider text-white/70" data-i18n="footer.contact">Contact</h2>
               <ul class="mt-3 space-y-3">
               <li><a href="mailto:contact@okemamy.com" class="link-u text-white/80 hover:text-white">contact@okemamy.com</a></li>
+              <li><a data-wa="footer" href="https://wa.me/221788267676?text=Bonjour%20Okemamy%2C%20j%27aimerais%20discuter%20d%27un%20projet." target="_blank" rel="noopener noreferrer" class="link-u text-white/80 hover:text-white">WhatsApp · +221 78 826 76 76<span class="sr-only" data-i18n="home.newTab"> (nouvel onglet)</span></a></li>
               <li><a href="tel:+221776857298" class="link-u text-white/80 hover:text-white" data-i18n="contact.phoneValue">+221 77 685 72 98</a></li>
               <li><a href="https://www.linkedin.com/company/okemamy/" target="_blank" rel="noopener noreferrer" class="link-u text-white/80 hover:text-white">LinkedIn<span class="sr-only" data-i18n="home.newTab"> (nouvel onglet)</span></a></li>
             </ul>
@@ -712,6 +926,11 @@
         </div>
       </div>
     </footer>
+
+    <!-- WhatsApp floating CTA -->
+    <aside aria-label="WhatsApp">
+      <a data-wa="float" href="https://wa.me/221788267676?text=Bonjour%20Okemamy%2C%20j%27aimerais%20discuter%20d%27un%20projet." target="_blank" rel="noopener noreferrer" class="wa-float fixed bottom-4 right-4 z-40 inline-flex h-14 min-w-14 items-center justify-center gap-2 rounded-full bg-wa px-4 font-semibold text-ink shadow-lg shadow-ink/20 ring-4 ring-white transition hover:-translate-y-0.5 hover:bg-wa-dark sm:bottom-6 sm:right-6 sm:px-5"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg><span class="sr-only sm:not-sr-only" data-i18n="home.wa.short">WhatsApp</span><span class="sr-only" data-i18n="home.newTab"> (nouvel onglet)</span></a>
+    </aside>
 
     <script src="projects.js"></script>
     <script src="i18n.js"></script>
@@ -829,6 +1048,13 @@
       if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
         document.querySelectorAll('.stat-number').forEach((el) => statObserver.observe(el));
       }
+    </script>
+
+    <script>
+      document.addEventListener('click', (e) => {
+        const a = e.target.closest('a[data-wa]');
+        if (a && typeof gtag === 'function') gtag('event', 'whatsapp_click', { link_location: a.dataset.wa });
+      });
     </script>
   </body>
 </html>
