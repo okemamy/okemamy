@@ -23,7 +23,7 @@ const Projects = {
       id: 'tukkijamm',
       image: 'images/partners/tukkijamm.png',
       category: 'mobile',
-      status: 'progress',
+      status: 'done',
       featured: true,
       fr: {
         title: 'Tukki Jamm',
@@ -82,7 +82,7 @@ const Projects = {
       id: 'sn-software',
       image: 'images/services/web_mobile_design.png',
       category: 'mobile',
-      status: 'progress',
+      status: 'done',
       featured: false,
       fr: {
         title: 'SN Software',
