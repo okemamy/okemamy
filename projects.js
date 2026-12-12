@@ -343,7 +343,7 @@ const Projects = {
       <li class="reveal is-visible row-hover group grid gap-4 border-b border-line py-8 hover:bg-cream lg:grid-cols-12 lg:items-baseline lg:gap-8 lg:px-4">
         <span class="font-mono text-sm text-ink/70 lg:col-span-1">${num}</span>
         <div class="lg:col-span-4">
-          <h3 class="text-2xl font-extrabold tracking-tight sm:text-3xl">${title}</h3>
+          <h3 class="text-xl font-extrabold tracking-tight sm:text-2xl">${title}</h3>
           <p class="mt-2 text-sm font-medium text-ink/70">${copy.client}</p>
         </div>
         <p class="text-ink/75 lg:col-span-4">${copy.desc}</p>

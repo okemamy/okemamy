@@ -6,7 +6,7 @@ const I18N = {
     fr: {
       meta: {
         title: 'Okemamy — Groupe Digital & Agriculture (Dakar, Sénégal)',
-        description: 'Okemamy est un groupe africain aux savoir-faire complémentaires — technologie (web, mobile, design, formation) et agriculture (bissap & niébé) — basé à Dakar, au Sénégal.',
+        description: 'Okemamy est un groupe africain aux savoir-faire complémentaires — technologie (web, mobile, design, formation) et agriculture (bissap) — basé à Dakar, au Sénégal.',
         ogSiteName: 'Groupe Okemamy'
       },
       nav: {
@@ -63,16 +63,16 @@ const I18N = {
         },
         agri: {
           title: 'Agriculture',
-          desc: 'Culture et production de bissap et de niébé — de la parcelle au produit fini, nous structurons une filière locale, responsable et traçable.',
+          desc: 'Culture et production de bissap — de la parcelle au produit fini, nous structurons une filière locale, responsable et traçable.',
           cta: 'Voir le pôle Agriculture →'
         }
       },
       about: {
         title: 'À propos du groupe Okemamy',
         p1: 'Okemamy est un groupe africain aux savoir-faire complémentaires — de la technologie à l\'agriculture, et au-delà. Depuis 2018, nous mettons expertise, ancrage local et innovation au service d\'un développement durable, au Sénégal et au-delà.',
-        p2: 'Nos équipes réunissent ingénieurs, designers, formateurs et producteurs. Côté tech, nous concevons des applications à fort impact (santé, mobilité, e-commerce) et formons la nouvelle génération. Côté agriculture, nous développons des filières bissap et niébé ancrées dans le terroir africain.',
+        p2: 'Nos équipes réunissent ingénieurs, designers, formateurs et producteurs. Côté tech, nous concevons des applications à fort impact (santé, mobilité, e-commerce) et formons la nouvelle génération. Côté agriculture, nous développons une filière bissap ancrée dans le terroir africain.',
         f1: 'Digital : santé, mobilité, e-commerce',
-        f2: 'Agriculture : bissap & niébé',
+        f2: 'Agriculture : bissap',
         f3: 'Formation : 1 350+ apprenants',
         f4: 'Siège à Dakar, Sénégal',
         tileDigital: 'Digital & Technologie',
@@ -100,14 +100,10 @@ const I18N = {
       },
       agriculture: {
         title: 'Pôle Agriculture',
-        subtitle: 'De la parcelle au produit fini — nous cultivons, transformons et valorisons deux fleurons de l\'agriculture africaine, le bissap et le niébé.',
+        subtitle: 'Nous cultivons, transformons et valorisons le bissap, fleuron de l\'agriculture sénégalaise.',
         bissap: {
           title: 'Production de bissap',
           desc: 'Culture, récolte, séchage et conditionnement de l\'hibiscus. Une filière ancrée dans le terroir sénégalais et pilotée en circuit court.'
-        },
-        niebe: {
-          title: 'Production de niébé',
-          desc: 'Culture et post-récolte du haricot cornille : tri, calibrage et commercialisation. Une légumineuse à haute valeur nutritive.'
         },
         filiere: {
           title: 'Transformation & filière',
@@ -147,7 +143,7 @@ const I18N = {
           "title1": "Nous bâtissons",
           "title2": "le numérique",
           "title3": "et cultivons l'avenir de l'Afrique.",
-          "lead": "Okemamy conçoit des applications web et mobiles pour les startups, entreprises et institutions africaines — et développe des filières agricoles responsables autour du bissap et du niébé."
+          "lead": "Okemamy conçoit des applications web et mobiles pour les startups, entreprises et institutions africaines — et développe des filières agricoles responsables autour du bissap."
         },
         "clients": {
           "label": "01 — Clients",
@@ -249,7 +245,7 @@ const I18N = {
           "q4": "Proposez-vous des formations ?",
           "a4": "Oui. Avec des partenaires comme Simplon, l'OIF (D-CLIC) ou Energy Generation, nous avons formé plus de 1 350 apprenants. Nous pouvons aussi former vos équipes internes.",
           "q5": "Que fait le pôle Agriculture ?",
-          "a5": "Il cultive, transforme et valorise le bissap (hibiscus) et le niébé (haricot cornille), en structurant des filières courtes, responsables et traçables au Sénégal.",
+          "a5": "Il cultive, transforme et valorise le bissap (hibiscus), en structurant des filières courtes, responsables et traçables au Sénégal.",
           "q6": "Comment démarrer un projet avec vous ?",
           "a6": "Écrivez-nous à contact@okemamy.com ou appelez le +221 77 685 72 98. Nous organisons un premier échange pour comprendre vos besoins et vous proposer une approche adaptée."
         },
@@ -316,7 +312,7 @@ const I18N = {
     en: {
       meta: {
         title: 'Okemamy — Digital & Agriculture group (Dakar, Senegal)',
-        description: 'Okemamy is an African group with complementary expertise — technology (web, mobile, design, training) and agriculture (bissap & niébé) — based in Dakar, Senegal.',
+        description: 'Okemamy is an African group with complementary expertise — technology (web, mobile, design, training) and agriculture (bissap) — based in Dakar, Senegal.',
         ogSiteName: 'Okemamy Group'
       },
       nav: {
@@ -373,16 +369,16 @@ const I18N = {
         },
         agri: {
           title: 'Agriculture',
-          desc: 'Growing and producing bissap and niébé — from the field to the finished product, we\'re building a local, responsible, traceable supply chain.',
+          desc: 'Growing and producing bissap — from the field to the finished product, we\'re building a local, responsible, traceable supply chain.',
           cta: 'Explore Agriculture →'
         }
       },
       about: {
         title: 'About the Okemamy Group',
         p1: 'Okemamy is an African group with complementary expertise — from technology to agriculture, and beyond. Since 2018, we\'ve combined skill, local roots, and innovation to power sustainable development, in Senegal and beyond.',
-        p2: 'Our teams bring together engineers, designers, trainers, and farmers. On the tech side, we build high-impact applications (health, mobility, e-commerce) and train the next generation. On the agriculture side, we grow bissap and niébé value chains rooted in African soil.',
+        p2: 'Our teams bring together engineers, designers, trainers, and farmers. On the tech side, we build high-impact applications (health, mobility, e-commerce) and train the next generation. On the agriculture side, we grow a bissap value chain rooted in African soil.',
         f1: 'Digital: health, mobility & e-commerce',
-        f2: 'Agriculture: bissap & niébé',
+        f2: 'Agriculture: bissap',
         f3: 'Training: 1,350+ learners',
         f4: 'Headquartered in Dakar, Senegal',
         tileDigital: 'Digital & Technology',
@@ -410,14 +406,10 @@ const I18N = {
       },
       agriculture: {
         title: 'Agriculture pillar',
-        subtitle: 'From field to finished product — we grow, process, and add value to two flagship African crops: bissap and niébé.',
+        subtitle: 'We grow, process, and add value to bissap, a flagship Senegalese crop.',
         bissap: {
           title: 'Bissap production',
           desc: 'Growing, harvesting, drying, and packaging hibiscus. A short-loop supply chain rooted in Senegalese soil.'
-        },
-        niebe: {
-          title: 'Niébé production',
-          desc: 'Cultivating and processing cowpea: sorting, calibration, and distribution. A legume with high nutritional value.'
         },
         filiere: {
           title: 'Processing & value chain',
@@ -457,7 +449,7 @@ const I18N = {
           "title1": "We build",
           "title2": "digital products",
           "title3": "and grow Africa's future.",
-          "lead": "Okemamy designs web and mobile apps for African startups, companies and institutions — and develops responsible agricultural value chains around bissap and cowpea."
+          "lead": "Okemamy designs web and mobile apps for African startups, companies and institutions — and develops responsible agricultural value chains around bissap."
         },
         "clients": {
           "label": "01 — Clients",
@@ -559,7 +551,7 @@ const I18N = {
           "q4": "Do you offer training?",
           "a4": "Yes. With partners such as Simplon, the OIF (D-CLIC) and Energy Generation, we have trained more than 1,350 learners. We can also train your in-house teams.",
           "q5": "What does the Agriculture pillar do?",
-          "a5": "It grows, processes and markets bissap (hibiscus) and cowpea (niébé), building short, responsible and traceable value chains in Senegal.",
+          "a5": "It grows, processes and markets bissap (hibiscus), building short, responsible and traceable value chains in Senegal.",
           "q6": "How do we start a project with you?",
           "a6": "Email contact@okemamy.com or call +221 77 685 72 98. We'll set up a first conversation to understand your needs and suggest the right approach."
         },
