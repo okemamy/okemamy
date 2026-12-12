@@ -6,7 +6,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <script>document.documentElement.classList.add('js');</script>
     <script src="https://cdn.tailwindcss.com"></script>
@@ -15,8 +15,9 @@
         theme: {
           extend: {
             fontFamily: {
-              sans: ['"Inter Tight"', 'system-ui', 'sans-serif'],
-              mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace']
+              sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+              // Labels keep the font-mono class but now use the same typeface
+              mono: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
             },
             colors: {
               // Okemamy brand: blue #1e3c94, orange #f47f21, yellow #f8c561
@@ -30,7 +31,7 @@
               sun: { DEFAULT: '#f8c561', light: '#ffefc2' },
               primary: { DEFAULT: '#1e3c94', on: '#ffffff' }
             },
-            letterSpacing: { tightest: '-0.045em' }
+            letterSpacing: { tightest: '-0.035em' }
           }
         }
       }
@@ -88,12 +89,12 @@
     <meta property="og:url" content="https://okemamy.com/">
     <meta property="og:title" content="Okemamy — Agence web & mobile et agriculture à Dakar, Sénégal">
     <meta property="og:description" content="Groupe africain aux savoir-faire complémentaires : technologie et agriculture (bissap). Basé à Dakar, au Sénégal.">
-    <meta property="og:image" content="https://okemamy.com/images/logo.png">
-    <meta property="og:image:secure_url" content="https://okemamy.com/images/logo.png">
+    <meta property="og:image" content="https://okemamy.com/images/og-image.png">
+    <meta property="og:image:secure_url" content="https://okemamy.com/images/og-image.png">
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Okemamy — Groupe Digital & Agriculture">
+    <meta property="og:image:alt" content="Okemamy — Applications web &amp; mobiles, formation et filière bissap à Dakar. WhatsApp +221 78 826 76 76">
     <meta property="og:site_name" content="Okemamy">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:locale:alternate" content="en_US">
@@ -102,8 +103,8 @@
     <meta name="twitter:url" content="https://okemamy.com/">
     <meta name="twitter:title" content="Okemamy — Agence web & mobile et agriculture à Dakar, Sénégal">
     <meta name="twitter:description" content="Groupe africain aux savoir-faire complémentaires — technologie et agriculture (bissap). Dakar, Sénégal.">
-    <meta name="twitter:image" content="https://okemamy.com/images/logo.png">
-    <meta name="twitter:image:alt" content="Okemamy — Groupe Digital & Agriculture">
+    <meta name="twitter:image" content="https://okemamy.com/images/og-image.png">
+    <meta name="twitter:image:alt" content="Okemamy — Applications web &amp; mobiles, formation et filière bissap à Dakar. WhatsApp +221 78 826 76 76">
 
     <link rel="alternate" hreflang="fr" href="https://okemamy.com/">
     <link rel="alternate" hreflang="en" href="https://okemamy.com/?lang=en">
@@ -339,7 +340,7 @@
           "description": "Groupe africain aux savoir-faire complémentaires — Digital & Technologie et Agriculture (bissap) — basé à Dakar, au Sénégal.",
           "inLanguage": "fr-FR",
           "dateModified": "2026-12-12",
-          "primaryImageOfPage": "https://okemamy.com/images/logo.png",
+          "primaryImageOfPage": "https://okemamy.com/images/og-image.png",
           "mainEntity": {
             "@id": "https://okemamy.com/#faq"
           }
