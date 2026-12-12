@@ -297,44 +297,72 @@ const Projects = {
     const copy = project[lang] || project.fr;
     const L = this.labels(lang);
     const statusLabel = project.status === 'progress' ? L.statusProgress : L.statusDone;
-    const statusClass =
-      project.status === 'progress'
-        ? 'bg-tertiary/15 text-tertiary'
-        : 'bg-emerald-500/15 text-emerald-800';
-
+    const statusClass = project.status === 'progress' ? 'bg-sun text-ink' : 'bg-cobalt text-white';
     const tags = copy.tags
-      .map((tag) => `<span class="rounded-full bg-primary-container/60 px-2.5 py-0.5 text-xs font-medium text-primary">${tag}</span>`)
+      .map((tag) => `<span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">${tag}</span>`)
       .join('');
-
-    const mediaClass = project.preview
-      ? 'h-44 w-full object-cover'
-      : 'max-h-28 w-full object-contain';
-    const mediaWrapperClass = project.preview
-      ? 'h-44 overflow-hidden bg-surface-dim'
-      : 'flex h-44 items-center justify-center bg-surface-dim p-6';
-
+    const media = project.preview
+      ? `<img src="${project.image}" alt="${copy.title}" class="h-full w-full object-cover object-top transition duration-500 group-hover:scale-[1.03]" loading="lazy">`
+      : `<img src="${project.image}" alt="${copy.title}" class="max-h-28 w-auto object-contain transition duration-500 group-hover:scale-105" loading="lazy">`;
     const visitLabel = L.visit || (lang === 'en' ? 'Visit site →' : 'Voir le site →');
     const visitLink = project.url
-      ? `<a href="${project.url}" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex w-fit items-center gap-1 text-label-large font-semibold text-primary transition hover:gap-2">${visitLabel}</a>`
+      ? `<a href="${project.url}" target="_blank" rel="noopener noreferrer" class="link-u mt-6 w-fit font-semibold">${visitLabel}<span class="sr-only">${lang === 'en' ? ' (opens in a new tab)' : ' (nouvel onglet)'}</span></a>`
       : '';
 
     return `
-      <article class="project-card flex flex-col overflow-hidden rounded-3xl bg-surface-bright shadow-md-elevation-1 transition hover:-translate-y-1 hover:shadow-md-elevation-3" data-category="${project.category}" data-status="${project.status}">
-        <div class="${mediaWrapperClass}">
-          <img src="${project.image}" alt="${copy.title}" class="${mediaClass}" loading="lazy">
+      <article class="project-card group flex flex-col overflow-hidden rounded-[2rem] border border-line bg-cream transition duration-300 hover:-translate-y-1 hover:border-cobalt" data-category="${project.category}" data-status="${project.status}">
+        <div class="relative flex h-52 items-center justify-center overflow-hidden border-b border-line bg-paper ${project.preview ? '' : 'p-8'}">
+          ${media}
+          <span class="absolute left-4 top-4 rounded-full px-3 py-1 font-mono text-xs ${statusClass}">${statusLabel}</span>
         </div>
-        <div class="flex flex-1 flex-col p-6">
-          <div class="mb-3 flex flex-wrap items-center gap-2">
-            <span class="rounded-full px-2.5 py-0.5 text-xs font-semibold ${statusClass}">${statusLabel}</span>
-            <span class="text-xs font-medium text-on-surface-variant">${copy.client}</span>
-          </div>
-          <h3 class="text-title-large font-semibold text-primary">${copy.title}</h3>
-          <p class="mt-2 flex-1 text-body-medium text-on-surface-variant">${copy.desc}</p>
-          <div class="mt-4 flex flex-wrap gap-2">${tags}</div>
+        <div class="flex flex-1 flex-col p-7">
+          <p class="font-mono text-xs uppercase tracking-wider text-ink/70">${copy.client}</p>
+          <h3 class="mt-2 text-2xl font-extrabold tracking-tight">${copy.title}</h3>
+          <p class="mt-3 flex-1 text-ink/70">${copy.desc}</p>
+          <div class="mt-6 flex flex-wrap gap-2">${tags}</div>
           ${visitLink}
         </div>
       </article>
     `;
+  },
+
+  rowHtml(project, lang, index) {
+    const copy = project[lang] || project.fr;
+    const L = this.labels(lang);
+    const statusLabel = project.status === 'progress' ? L.statusProgress : L.statusDone;
+    const statusClass = project.status === 'progress' ? 'bg-sun text-ink' : 'bg-cobalt text-white';
+    const num = String(index + 1).padStart(2, '0');
+    const tags = copy.tags
+      .map((tag) => `<span class="rounded-full border border-ink/20 px-3 py-1 font-mono text-xs">${tag}</span>`)
+      .join('');
+    const title = project.url
+      ? `<a href="${project.url}" target="_blank" rel="noopener noreferrer" class="link-u">${copy.title} <span aria-hidden="true">↗</span><span class="sr-only">${lang === 'en' ? ' (opens in a new tab)' : ' (nouvel onglet)'}</span></a>`
+      : copy.title;
+
+    return `
+      <li class="reveal is-visible row-hover group grid gap-4 border-b border-line py-8 hover:bg-cream lg:grid-cols-12 lg:items-baseline lg:gap-8 lg:px-4">
+        <span class="font-mono text-sm text-ink/70 lg:col-span-1">${num}</span>
+        <div class="lg:col-span-4">
+          <h3 class="text-2xl font-extrabold tracking-tight sm:text-3xl">${title}</h3>
+          <p class="mt-2 text-sm font-medium text-ink/70">${copy.client}</p>
+        </div>
+        <p class="text-ink/75 lg:col-span-4">${copy.desc}</p>
+        <div class="flex flex-wrap items-center gap-2 lg:col-span-3 lg:justify-end">
+          <span class="rounded-full px-3 py-1 font-mono text-xs ${statusClass}">${statusLabel}</span>
+          ${tags}
+        </div>
+      </li>
+    `;
+  },
+
+  renderList(containerId, limit) {
+    const container = document.getElementById(containerId);
+    if (!container) return;
+    const lang = document.documentElement.lang || 'fr';
+    const featured = this.items.filter((p) => p.featured);
+    const others = this.items.filter((p) => !p.featured);
+    const list = [...featured, ...others].slice(0, limit);
+    container.innerHTML = list.map((p, i) => this.rowHtml(p, lang, i)).join('');
   },
 
   renderGrid(containerId, options = {}) {
@@ -362,25 +390,42 @@ const Projects = {
     const grid = document.getElementById('projects-page-grid');
     if (!buttons.length || !grid) return;
 
+    const paint = (active) => {
+      buttons.forEach((b) => {
+        const on = b === active;
+        b.setAttribute('aria-pressed', String(on));
+        b.classList.toggle('bg-cobalt', on);
+        b.classList.toggle('text-white', on);
+        b.classList.toggle('hover:bg-ink/5', !on);
+      });
+    };
+
     buttons.forEach((btn) => {
+      if (btn.getAttribute('aria-pressed') === 'true') paint(btn);
+      if (btn.dataset.bound) return;
+      btn.dataset.bound = '1';
       btn.addEventListener('click', () => {
-        const filter = btn.getAttribute('data-project-filter');
-        buttons.forEach((b) => {
-          const active = b === btn;
-          b.setAttribute('aria-pressed', String(active));
-          b.classList.toggle('bg-primary', active);
-          b.classList.toggle('text-primary-on', active);
-          b.classList.toggle('shadow-md-elevation-1', active);
-          b.classList.toggle('text-on-surface-variant', !active);
-        });
-        this.renderGrid('projects-page-grid', { category: filter });
+        paint(btn);
+        this.currentFilter = btn.getAttribute('data-project-filter');
+        this.renderGrid('projects-page-grid', { category: this.currentFilter });
+        this.updateCount();
       });
     });
   },
 
+  updateCount() {
+    const el = document.getElementById('projects-count');
+    const grid = document.getElementById('projects-page-grid');
+    if (!el || !grid) return;
+    const lang = document.documentElement.lang || 'fr';
+    const n = grid.children.length;
+    el.textContent = lang === 'en' ? `${n} project${n > 1 ? 's' : ''}` : `${n} projet${n > 1 ? 's' : ''}`;
+  },
+
   renderAll() {
-    this.renderGrid('projects-home-grid', { featuredOnly: true, limit: 3 });
-    this.renderGrid('projects-page-grid');
+    this.renderList('projects-home-list', 7);
+    this.renderGrid('projects-page-grid', { category: this.currentFilter || 'all' });
     this.setupFilters();
+    this.updateCount();
   }
 };

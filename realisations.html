@@ -6,64 +6,56 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
+    <script>document.documentElement.classList.add('js');</script>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = {
         theme: {
           extend: {
             fontFamily: {
-              sans: ['Poppins', 'system-ui', 'sans-serif']
+              sans: ['"Inter Tight"', 'system-ui', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace']
             },
             colors: {
-              primary: {
-                DEFAULT: '#1e3c94',
-                container: '#d6e3ff',
-                on: '#ffffff'
-              },
-              secondary: {
-                DEFAULT: '#f8c561',
-                container: '#ffefc2',
-                on: '#1e3c94'
-              },
-              tertiary: {
-                DEFAULT: '#f47f21',
-                container: '#ffdbc8',
-                on: '#ffffff'
-              },
-              surface: {
-                DEFAULT: '#fafafa',
-                dim: '#f5f5f5',
-                bright: '#ffffff'
-              },
-              outline: '#79747e',
-              'on-surface': '#1c1b1f',
-              'on-surface-variant': '#49454f'
+              // Okemamy brand: blue #1e3c94, orange #f47f21, yellow #f8c561
+              ink: '#14204a',
+              paper: '#f5f7fc',
+              cream: '#ffffff',
+              line: '#dde3f0',
+              accent: { DEFAULT: '#f47f21', dark: '#c95f0c', ink: '#b4530a', light: '#ffdbc8' },
+              cobalt: { DEFAULT: '#1e3c94', dark: '#142a6b', light: '#d6e3ff', hover: '#26479f' },
+              sun: { DEFAULT: '#f8c561', light: '#ffefc2' },
+              primary: { DEFAULT: '#1e3c94', on: '#ffffff' }
             },
-            fontSize: {
-              'display-small': ['2.25rem', { lineHeight: '2.75rem', fontWeight: '700' }],
-              'display-medium': ['2.75rem', { lineHeight: '3.25rem', fontWeight: '700' }],
-              'headline-large': ['2rem', { lineHeight: '2.5rem', fontWeight: '700' }],
-              'headline-medium': ['1.75rem', { lineHeight: '2.25rem', fontWeight: '700' }],
-              'title-large': ['1.375rem', { lineHeight: '1.75rem', fontWeight: '600' }],
-              'title-medium': ['1rem', { lineHeight: '1.5rem', fontWeight: '600', letterSpacing: '0.009em' }],
-              'title-small': ['0.875rem', { lineHeight: '1.25rem', fontWeight: '600' }],
-              'body-large': ['1rem', { lineHeight: '1.5rem', letterSpacing: '0.031em' }],
-              'body-medium': ['0.875rem', { lineHeight: '1.25rem', letterSpacing: '0.016em' }],
-              'body-small': ['0.75rem', { lineHeight: '1rem' }],
-              'label-large': ['0.875rem', { lineHeight: '1.25rem', letterSpacing: '0.006em', fontWeight: '500' }]
-            },
-            boxShadow: {
-              'md-elevation-1': '0 1px 2px rgba(0,0,0,0.3), 0 1px 3px 1px rgba(0,0,0,0.15)',
-              'md-elevation-2': '0 1px 2px rgba(0,0,0,0.3), 0 2px 6px 2px rgba(0,0,0,0.15)',
-              'md-elevation-3': '0 4px 8px 3px rgba(0,0,0,0.15), 0 1px 3px rgba(0,0,0,0.3)'
-            }
+            letterSpacing: { tightest: '-0.045em' }
           }
         }
       }
     </script>
-
+    <style>
+      ::selection { background: #1e3c94; color: #fff; }
+      :focus-visible { outline: 3px solid #1e3c94; outline-offset: 3px; border-radius: 6px; }
+      .bg-cobalt :focus-visible, .bg-cobalt-dark :focus-visible { outline-color: #f8c561; }
+      .link-u { background-image: linear-gradient(currentColor, currentColor); background-size: 0 2px; background-repeat: no-repeat; background-position: 0 100%; transition: background-size .3s ease; }
+      .link-u:hover { background-size: 100% 2px; }
+      .js .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+      .js .reveal.is-visible { opacity: 1; transform: none; }
+      .marquee { display: flex; width: max-content; animation: marquee 40s linear infinite; }
+      .marquee:hover, .marquee-wrap:focus-within .marquee, .marquee.is-paused { animation-play-state: paused; }
+      @keyframes marquee { to { transform: translateX(-50%); } }
+      section[id] { scroll-margin-top: 84px; }
+      .watermark::after { content: attr(data-text); }
+      details > summary { list-style: none; cursor: pointer; }
+      details > summary::-webkit-details-marker { display: none; }
+      details[open] .faq-icon { transform: rotate(45deg); }
+      .row-hover { transition: background-color .25s ease, padding .25s ease; }
+      @media (prefers-reduced-motion: reduce) {
+        .js .reveal { opacity: 1; transform: none; transition: none; }
+        .marquee { animation: none; }
+      }
+    </style>
     <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
@@ -143,128 +135,117 @@
       gtag('config', 'UA-133237339-4');
     </script>
   </head>
-  <body class="bg-surface font-sans text-on-surface antialiased" data-page="realisations">
-    <header class="sticky top-0 z-50 border-b border-outline/20 bg-surface-bright/95 backdrop-blur-sm">
-      <nav class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8" data-i18n-aria="nav.aria">
-        <a href="index.html" class="flex shrink-0 items-center">
-          <img src="images/logo.png" alt="Okemamy Logo" class="h-16 w-auto sm:h-20">
+  <body class="bg-paper font-sans text-ink antialiased" data-page="realisations">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-cobalt focus:px-4 focus:py-2 focus:text-white" data-i18n="home.skip">Aller au contenu</a>
+
+    <!-- Header -->
+    <header id="site-header" class="sticky top-0 z-50 border-b border-transparent bg-paper/90 backdrop-blur-md transition-[border-color,box-shadow] duration-300">
+      <nav class="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-3 px-5 py-3 sm:px-8 lg:px-12" data-i18n-aria="nav.aria">
+        <a href="index.html" class="flex shrink-0 items-center gap-3" aria-label="Okemamy">
+          <img src="images/logo.png" alt="" class="h-11 w-auto sm:h-16">
         </a>
 
         <div class="flex items-center gap-2 lg:order-3">
-          <div class="flex rounded-full border border-outline/30 bg-surface-dim p-1" role="group" data-i18n-aria="nav.lang">
-            <button type="button" id="lang-fr" class="rounded-full px-3 py-1.5 text-xs font-semibold transition" aria-pressed="true">FR</button>
-            <button type="button" id="lang-en" class="rounded-full px-3 py-1.5 text-xs font-semibold transition" aria-pressed="false">EN</button>
+          <div class="flex rounded-full border border-ink/15 p-0.5 font-mono" role="group" data-i18n-aria="nav.lang">
+            <button type="button" id="lang-fr" class="h-8 rounded-full px-3 text-xs font-medium transition" aria-pressed="true">FR</button>
+            <button type="button" id="lang-en" class="h-8 rounded-full px-3 text-xs font-medium transition" aria-pressed="false">EN</button>
           </div>
-          <button
-            type="button"
-            id="nav-toggle"
-            class="inline-flex h-12 w-12 items-center justify-center rounded-full text-primary transition hover:bg-primary/8 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary lg:hidden"
-            aria-expanded="false"
-            aria-controls="nav-menu"
-            data-i18n-aria="nav.open"
-          >
-            <svg class="h-6 w-6" id="nav-icon-open" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>
-            </svg>
-            <svg class="hidden h-6 w-6" id="nav-icon-close" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/>
-            </svg>
+          <a href="index.html#contact" class="hidden h-10 items-center rounded-full bg-accent px-5 text-sm font-semibold text-ink transition hover:bg-cobalt hover:text-white sm:inline-flex" data-i18n="home.navCta">Parlons projet</a>
+          <button type="button" id="nav-toggle" class="inline-flex h-11 w-11 items-center justify-center rounded-full transition hover:bg-ink/5 lg:hidden" aria-expanded="false" aria-controls="nav-menu" data-i18n-aria="nav.open">
+            <svg class="h-6 w-6" id="nav-icon-open" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" d="M4 8h16M4 16h16"/></svg>
+            <svg class="hidden h-6 w-6" id="nav-icon-close" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
           </button>
         </div>
 
-        <div id="nav-menu" class="hidden w-full flex-col gap-1 border-t border-outline/20 pt-4 lg:order-2 lg:flex lg:w-auto lg:flex-1 lg:flex-row lg:items-center lg:justify-end lg:gap-2 lg:border-0 lg:pt-0">
-          <a href="index.html#group" class="rounded-full px-4 py-3 text-sm font-medium text-on-surface-variant transition hover:bg-primary/8 hover:text-primary" data-i18n="nav.group">Groupe</a>
-          <a href="index.html#services" class="rounded-full px-4 py-3 text-sm font-medium text-on-surface-variant transition hover:bg-primary/8 hover:text-primary" data-i18n="nav.services">Digital</a>
-          <a href="index.html#agriculture" class="rounded-full px-4 py-3 text-sm font-medium text-on-surface-variant transition hover:bg-primary/8 hover:text-primary" data-i18n="nav.agriculture">Agriculture</a>
-          <a href="realisations.html" class="rounded-full bg-primary/10 px-4 py-3 text-sm font-semibold text-primary" data-i18n="nav.work" aria-current="page">Réalisations</a>
-          <a href="index.html#about" class="rounded-full px-4 py-3 text-sm font-medium text-on-surface-variant transition hover:bg-primary/8 hover:text-primary" data-i18n="nav.about">À propos</a>
-          <a href="index.html#presence" class="rounded-full px-4 py-3 text-sm font-medium text-on-surface-variant transition hover:bg-primary/8 hover:text-primary" data-i18n="nav.presence">Présence</a>
-          <a href="index.html#contact" class="rounded-full px-4 py-3 text-sm font-medium text-on-surface-variant transition hover:bg-primary/8 hover:text-primary" data-i18n="nav.contact">Contact</a>
-          <a href="https://www.linkedin.com/company/okemamy/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full px-4 py-3 text-sm font-semibold text-primary transition hover:bg-primary/8" title="LinkedIn Okemamy">
-            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-            LinkedIn
-          </a>
+        <div id="nav-menu" class="hidden w-full flex-col gap-1 border-t border-line pt-3 text-[15px] font-medium lg:order-2 lg:flex lg:w-auto lg:flex-1 lg:flex-row lg:items-center lg:justify-center lg:gap-7 lg:border-0 lg:pt-0">
+          <a href="index.html#clients" class="nav-link link-u py-2 lg:py-0" data-i18n="home.nav.clients">Clients</a>
+          <a href="index.html#services" class="nav-link link-u py-2 lg:py-0" data-i18n="home.nav.services">Services</a>
+          <a href="index.html#agriculture" class="nav-link link-u py-2 lg:py-0" data-i18n="nav.agriculture">Agriculture</a>
+          <a href="realisations.html" aria-current="page" class="nav-link link-u py-2 text-accent-ink underline decoration-2 underline-offset-8 lg:py-0" data-i18n="nav.work">Réalisations</a>
+          <a href="index.html#how" class="nav-link link-u py-2 lg:py-0" data-i18n="home.nav.how">Notre approche</a>
+          <a href="index.html#faq" class="nav-link link-u py-2 lg:py-0" data-i18n="home.nav.faq">FAQ</a>
+          <a href="index.html#contact" class="mt-2 inline-flex h-12 items-center justify-center rounded-full bg-accent px-5 font-semibold text-ink sm:hidden" data-i18n="home.navCta">Parlons projet</a>
         </div>
       </nav>
     </header>
 
-    <main>
-      <section class="bg-primary text-primary-on [clip-path:polygon(0_0,100%_0,100%_92%,0_100%)]">
-        <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
-          <h1 class="max-w-3xl text-display-small font-bold sm:text-display-medium" data-i18n="portfolio.title">Nos réalisations</h1>
-          <p class="mt-4 max-w-2xl text-body-large text-white/90" data-i18n="portfolio.pageLead">
-            Explorez notre portfolio : sites web, identités visuelles, applications et campagnes social media.
-          </p>
+    <main id="main">
+      <section class="relative overflow-hidden">
+        <div class="mx-auto max-w-[1440px] px-5 pb-14 pt-14 sm:px-8 sm:pt-20 lg:px-12 lg:pt-28">
+          <nav class="font-mono text-xs uppercase tracking-[0.18em] text-ink/70" aria-label="Breadcrumb">
+            <a href="index.html" class="link-u" data-i18n="footer.home">Accueil</a> <span aria-hidden="true">/</span> <span data-i18n="nav.work">Réalisations</span>
+          </nav>
+          <h1 class="mt-6 max-w-[18ch] text-[2.75rem] font-extrabold leading-[0.95] tracking-tightest text-cobalt sm:text-7xl lg:text-8xl" data-i18n="portfolio.title">Réalisations du pôle Digital</h1>
+          <p class="mt-8 max-w-2xl text-xl leading-relaxed text-ink/75 sm:text-2xl" data-i18n="portfolio.pageLead">Institut Pasteur, Yoonema, Tukki Jamm, Shopmeaway, Respublica, Simplon, OIF D-CLIC et bien d'autres : découvrez notre expertise full stack.</p>
         </div>
       </section>
 
-      <section class="py-16 sm:py-20">
-        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div class="flex flex-wrap justify-center gap-2" role="group" aria-label="Filtrer les réalisations">
-            <button type="button" data-project-filter="all" aria-pressed="true" class="rounded-full bg-primary px-4 py-2 text-sm font-semibold text-primary-on shadow-md-elevation-1" data-i18n="portfolio.filterAll">Tout</button>
-            <button type="button" data-project-filter="web" aria-pressed="false" class="rounded-full px-4 py-2 text-sm font-semibold text-on-surface-variant transition hover:bg-primary/8" data-i18n="portfolio.filterWeb">Web</button>
-            <button type="button" data-project-filter="mobile" aria-pressed="false" class="rounded-full px-4 py-2 text-sm font-semibold text-on-surface-variant transition hover:bg-primary/8" data-i18n="portfolio.filterMobile">Mobile</button>
-            <button type="button" data-project-filter="formation" aria-pressed="false" class="rounded-full px-4 py-2 text-sm font-semibold text-on-surface-variant transition hover:bg-primary/8" data-i18n="portfolio.filterFormation">Formation</button>
+      <section class="border-t border-cobalt pb-24 pt-10">
+        <div class="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <h2 class="sr-only" data-i18n="home.projectsHeading">Liste des projets</h2>
+            <div class="flex flex-wrap gap-2" role="group" aria-label="Filtrer les réalisations" data-i18n-aria="home.filterAria">
+              <button type="button" data-project-filter="all" aria-pressed="true" class="filter-btn rounded-full border-2 border-cobalt px-5 py-2 text-sm font-semibold transition" data-i18n="portfolio.filterAll">Tout</button>
+              <button type="button" data-project-filter="web" aria-pressed="false" class="filter-btn rounded-full border-2 border-cobalt px-5 py-2 text-sm font-semibold transition" data-i18n="portfolio.filterWeb">Web</button>
+              <button type="button" data-project-filter="mobile" aria-pressed="false" class="filter-btn rounded-full border-2 border-cobalt px-5 py-2 text-sm font-semibold transition" data-i18n="portfolio.filterMobile">Mobile</button>
+              <button type="button" data-project-filter="formation" aria-pressed="false" class="filter-btn rounded-full border-2 border-cobalt px-5 py-2 text-sm font-semibold transition" data-i18n="portfolio.filterFormation">Formation</button>
+            </div>
+            <p id="projects-count" class="font-mono text-xs uppercase tracking-wider text-ink/70" aria-live="polite"></p>
           </div>
-
-          <div id="projects-page-grid" class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+          <div id="projects-page-grid" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
         </div>
       </section>
 
-      <section class="border-t border-outline/20 bg-surface-dim py-16 sm:py-20">
-        <div class="mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8">
-          <h2 class="text-headline-medium font-bold text-primary" data-i18n="portfolio.ctaTitle">Un projet en tête ?</h2>
-          <p class="mt-4 text-body-large text-on-surface-variant" data-i18n="portfolio.ctaSubtitle">
-            Discutons de votre prochaine réalisation avec l'équipe Okemamy.
-          </p>
-          <a
-            href="index.html#contact"
-            class="mt-8 inline-flex h-12 items-center justify-center rounded-full bg-primary px-8 text-sm font-semibold text-primary-on shadow-md-elevation-1 transition hover:shadow-md-elevation-2"
-            data-i18n="portfolio.ctaButton"
-          >
-            Nous contacter
+      <section class="bg-accent py-20 sm:py-28">
+        <div class="mx-auto flex max-w-[1440px] flex-col gap-10 px-5 sm:px-8 lg:flex-row lg:items-end lg:justify-between lg:px-12">
+          <div>
+            <h2 class="max-w-[14ch] text-5xl font-extrabold leading-[0.95] tracking-tightest text-cobalt sm:text-7xl" data-i18n="portfolio.ctaTitle">Un projet en tête ?</h2>
+            <p class="mt-6 max-w-xl text-xl text-ink" data-i18n="portfolio.ctaSubtitle">Discutons de votre prochaine réalisation avec l'équipe Okemamy.</p>
+          </div>
+          <a href="mailto:contact@okemamy.com" class="group inline-flex h-16 w-fit items-center gap-3 rounded-full bg-cobalt px-8 text-lg font-semibold text-white transition hover:bg-white hover:text-ink">
+            <span data-i18n="portfolio.ctaButton">Nous contacter</span>
+            <svg class="h-5 w-5 transition group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
         </div>
       </section>
     </main>
 
-    <footer class="bg-primary py-12 text-primary-on">
-      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
-          <div class="sm:col-span-2 lg:col-span-1">
-            <img src="images/logo.png" alt="Okemamy Logo" class="mb-4 h-14 w-auto brightness-0 invert">
-            <p class="max-w-xs text-body-medium text-white/80" data-i18n="footer.desc">
-              Okemamy est un groupe africain aux savoir-faire complémentaires — de la technologie à l'agriculture — engagé pour un développement durable au Sénégal, au Congo et au-delà.
-            </p>
+    <footer class="bg-cobalt-dark py-14 text-white">
+      <div class="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
+        <div class="grid gap-10 lg:grid-cols-12">
+          <div class="lg:col-span-5">
+            <img src="images/logo.png" alt="Okemamy Logo" class="h-12 w-auto brightness-0 invert">
+            <p class="mt-6 max-w-sm text-white/60" data-i18n="footer.desc">Okemamy est un groupe africain aux savoir-faire complémentaires.</p>
           </div>
-          <div>
-            <h4 class="text-title-medium font-semibold" data-i18n="footer.navigation">Navigation</h4>
-            <ul class="mt-4 space-y-2 text-body-medium">
-              <li><a href="index.html" class="text-white/70 transition hover:text-secondary" data-i18n="footer.home">Accueil</a></li>
-              <li><a href="index.html#services" class="text-white/70 transition hover:text-secondary" data-i18n="nav.services">Services</a></li>
-              <li><a href="realisations.html" class="text-white/70 transition hover:text-secondary" data-i18n="footer.work">Réalisations</a></li>
-              <li><a href="index.html#contact" class="text-white/70 transition hover:text-secondary" data-i18n="nav.contact">Contact</a></li>
+          <nav class="grid grid-cols-2 gap-8 text-sm sm:grid-cols-3 lg:col-span-7" aria-label="Footer" data-i18n-aria="home.footer.aria">
+            <div>
+              <h2 class="font-mono text-xs uppercase tracking-wider text-white/70" data-i18n="footer.navigation">Navigation</h2>
+              <ul class="mt-3 space-y-3">
+              <li><a href="index.html#clients" class="link-u text-white/80 hover:text-white" data-i18n="home.nav.clients">Clients</a></li>
+              <li><a href="index.html#services" class="link-u text-white/80 hover:text-white" data-i18n="home.nav.services">Services</a></li>
+              <li><a href="realisations.html" class="link-u text-white/80 hover:text-white" data-i18n="footer.work">Réalisations</a></li>
+              <li><a href="index.html#faq" class="link-u text-white/80 hover:text-white" data-i18n="home.nav.faq">FAQ</a></li>
             </ul>
-          </div>
-          <div>
-            <h4 class="text-title-medium font-semibold" data-i18n="footer.services">Services</h4>
-            <ul class="mt-4 space-y-2 text-body-medium">
-              <li><a href="index.html#services" class="text-white/70 transition hover:text-secondary" data-i18n="footer.webDev">Développement web</a></li>
-              <li><a href="index.html#services" class="text-white/70 transition hover:text-secondary" data-i18n="footer.graphicDesign">Design graphique</a></li>
+            </div>
+            <div>
+              <h2 class="font-mono text-xs uppercase tracking-wider text-white/70" data-i18n="home.footer.pillars">Pôles</h2>
+              <ul class="mt-3 space-y-3">
+              <li><a href="index.html#services" class="link-u text-white/80 hover:text-white" data-i18n="group.tech.title">Digital &amp; Technologie</a></li>
+              <li><a href="index.html#agriculture" class="link-u text-white/80 hover:text-white" data-i18n="group.agri.title">Agriculture</a></li>
             </ul>
-          </div>
-          <div>
-            <h4 class="text-title-medium font-semibold" data-i18n="footer.contact">Contact</h4>
-            <ul class="mt-4 space-y-2 text-body-medium text-white/70">
-              <li><span class="font-semibold text-white/90" data-i18n="footer.hqShort">Dakar :</span> <span data-i18n="contact.addressValue">Sicap Foire N°111, Dakar, Sénégal</span></li>
-              <li><span class="font-semibold text-white/90" data-i18n="footer.branchShort">Brazzaville :</span> <span data-i18n="contact.branchValue">Brazzaville, République du Congo</span></li>
-              <li><a href="mailto:contact@okemamy.com" class="transition hover:text-secondary">contact@okemamy.com</a></li>
-              <li><a href="tel:+221776857298" class="transition hover:text-secondary" data-i18n="contact.phoneValue">+221 77 685 72 98</a></li>
+            </div>
+            <div>
+              <h2 class="font-mono text-xs uppercase tracking-wider text-white/70" data-i18n="footer.contact">Contact</h2>
+              <ul class="mt-3 space-y-3">
+              <li><a href="mailto:contact@okemamy.com" class="link-u text-white/80 hover:text-white">contact@okemamy.com</a></li>
+              <li><a href="tel:+221776857298" class="link-u text-white/80 hover:text-white" data-i18n="contact.phoneValue">+221 77 685 72 98</a></li>
+              <li><a href="https://www.linkedin.com/company/okemamy/" target="_blank" rel="noopener noreferrer" class="link-u text-white/80 hover:text-white">LinkedIn<span class="sr-only" data-i18n="home.newTab"> (nouvel onglet)</span></a></li>
             </ul>
-          </div>
+            </div>
+          </nav>
         </div>
-        <hr class="my-8 border-white/20">
-        <div class="flex flex-col items-center justify-between gap-4 text-body-small text-white/70 sm:flex-row">
+        <div class="watermark mt-16 select-none text-[18vw] font-black leading-[0.8] tracking-tightest text-white/[0.06] lg:text-[15rem]" data-text="okemamy" aria-hidden="true"></div>
+        <div class="mt-8 flex flex-col justify-between gap-3 border-t border-white/15 pt-6 font-mono text-xs text-white/70 sm:flex-row">
           <p data-i18n="footer.copyright">© 2026 Okemamy. Tous droits réservés.</p>
           <p data-i18n="footer.made">Fait avec ❤️ en Afrique</p>
         </div>
@@ -279,10 +260,16 @@
       const iconOpen = document.getElementById('nav-icon-open');
       const iconClose = document.getElementById('nav-icon-close');
 
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && navToggle.getAttribute('aria-expanded') === 'true') {
+          navToggle.click();
+          navToggle.focus();
+        }
+      });
+
       navToggle.addEventListener('click', () => {
         const expanded = navToggle.getAttribute('aria-expanded') === 'true';
-        const lang = document.documentElement.lang || 'fr';
-        const t = I18N.strings[lang]?.nav;
+        const t = I18N.strings[document.documentElement.lang || 'fr']?.nav;
         navToggle.setAttribute('aria-expanded', String(!expanded));
         navToggle.setAttribute('aria-label', expanded ? t?.open : t?.close);
         navMenu.classList.toggle('hidden');
@@ -291,17 +278,14 @@
         iconClose.classList.toggle('hidden');
       });
 
-      navMenu.querySelectorAll('a').forEach((link) => {
-        link.addEventListener('click', () => {
-          if (window.innerWidth < 1024) {
-            navMenu.classList.add('hidden');
-            navMenu.classList.remove('flex');
-            navToggle.setAttribute('aria-expanded', 'false');
-            iconOpen.classList.remove('hidden');
-            iconClose.classList.add('hidden');
-          }
-        });
-      });
+      const header = document.getElementById('site-header');
+      const onScroll = () => {
+        const scrolled = window.scrollY > 8;
+        header.classList.toggle('border-line', scrolled);
+        header.classList.toggle('border-transparent', !scrolled);
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
     </script>
   </body>
 </html>
