@@ -6,7 +6,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <script>document.documentElement.classList.add('js');</script>
     <script src="https://cdn.tailwindcss.com"></script>
@@ -15,8 +15,9 @@
         theme: {
           extend: {
             fontFamily: {
-              sans: ['"Inter Tight"', 'system-ui', 'sans-serif'],
-              mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace']
+              sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+              // Labels keep the font-mono class but now use the same typeface
+              mono: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
             },
             colors: {
               // Okemamy brand: blue #1e3c94, orange #f47f21, yellow #f8c561
@@ -30,7 +31,7 @@
               sun: { DEFAULT: '#f8c561', light: '#ffefc2' },
               primary: { DEFAULT: '#1e3c94', on: '#ffffff' }
             },
-            letterSpacing: { tightest: '-0.045em' }
+            letterSpacing: { tightest: '-0.035em' }
           }
         }
       }
