@@ -23,4 +23,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://okemamy.com/realisations.html"/>
   </url>
 
+  <url>
+    <loc>https://okemamy.com/waajal/assistance.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://okemamy.com/waajal/suppression-donnees.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
 </urlset>

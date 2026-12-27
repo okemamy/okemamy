@@ -1,0 +1,26 @@
+/* Pages d'information des applications Waajal : couleurs et police du site, sans JavaScript. */
+:root { --ink: #14204a; --cobalt: #1e3c94; --line: #dde3f0; --paper: #f5f7fc; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.65 "Plus Jakarta Sans", system-ui, sans-serif; }
+header, footer { background: var(--cobalt); color: #fff; }
+.wrap { max-width: 48rem; margin: 0 auto; padding: 1rem 1.25rem; }
+header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; }
+header img { display: block; height: 40px; width: auto; filter: brightness(0) invert(1); }
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; font-size: .95rem; }
+header a, footer a { color: #fff; }
+nav a { padding: .35rem 0; }
+nav a[aria-current] { font-weight: 700; text-decoration-thickness: 2px; }
+main.wrap { padding-top: 2.5rem; padding-bottom: 4rem; }
+h1 { font-size: clamp(1.7rem, 5vw, 2.3rem); line-height: 1.2; margin: 0 0 1rem; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .5rem; }
+h3 { font-size: 1.05rem; margin: 1.5rem 0 .25rem; }
+p, ul, ol { margin: .5rem 0 1rem; }
+li { margin: .35rem 0; }
+main a { color: var(--cobalt); }
+:focus-visible { outline: 3px solid #f8c561; outline-offset: 3px; }
+main :focus-visible { outline-color: var(--cobalt); }
+.table { overflow-x: auto; margin: 1rem 0; }
+table { width: 100%; min-width: 34rem; border-collapse: collapse; background: #fff; font-size: .95rem; }
+th, td { border: 1px solid var(--line); padding: .6rem .75rem; text-align: left; vertical-align: top; }
+mark { background: #f8c561; color: var(--ink); padding: 0 .2em; }
+footer { font-size: .9rem; }
