@@ -254,7 +254,7 @@ const I18N = {
           "q5": "Que fait le pôle Agriculture ?",
           "a5": "Il cultive, transforme et valorise le bissap (hibiscus), en structurant des filières courtes, responsables et traçables au Sénégal.",
           "q6": "Comment démarrer un projet avec vous ?",
-          "a6": "Écrivez-nous sur WhatsApp au +221 78 826 76 76, à contact@okemamy.com, ou appelez le +221 77 685 72 98. Nous organisons un premier échange pour comprendre vos besoins et vous proposer une approche adaptée."
+          "a6": "Écrivez-nous sur WhatsApp ou appelez le +221 78 826 76 76, ou écrivez à contact@okemamy.com. Nous organisons un premier échange pour comprendre vos besoins et vous proposer une approche adaptée."
         },
         "contact": {
           "label": "07 — Contact"
@@ -295,7 +295,7 @@ const I18N = {
         hqLabel: 'Siège — Dakar',
         emailLabel: 'Email',
         phoneLabel: 'Téléphone',
-        phoneValue: '+221 77 685 72 98',
+        phoneValue: '+221 78 826 76 76',
         hoursLabel: 'Horaires',
         hoursValue: 'Lun - Ven : 9h00 - 18h00'
       },
@@ -567,7 +567,7 @@ const I18N = {
           "q5": "What does the Agriculture pillar do?",
           "a5": "It grows, processes and markets bissap (hibiscus), building short, responsible and traceable value chains in Senegal.",
           "q6": "How do we start a project with you?",
-          "a6": "Message us on WhatsApp at +221 78 826 76 76, email contact@okemamy.com, or call +221 77 685 72 98. We'll set up a first conversation to understand your needs and suggest the right approach."
+          "a6": "Message us on WhatsApp or call +221 78 826 76 76, or email contact@okemamy.com. We'll set up a first conversation to understand your needs and suggest the right approach."
         },
         "contact": {
           "label": "07 — Contact"
@@ -608,7 +608,7 @@ const I18N = {
         hqLabel: 'Headquarters — Dakar',
         emailLabel: 'Email',
         phoneLabel: 'Phone',
-        phoneValue: '+221 77 685 72 98',
+        phoneValue: '+221 78 826 76 76',
         hoursLabel: 'Hours',
         hoursValue: 'Mon - Fri: 9:00 AM - 6:00 PM'
       },
